@@ -20,8 +20,8 @@ export default function Scene({ onSolved, onWrong }: SceneProps) {
         height={330}
         reaction={reaction}
       >
-        <path d="M0 0h360v330H0z" fill="#dff4f3" stroke="none" />
-        <path d="M0 260q160-25 360 0v70H0z" fill="#e3f4d5" stroke="none" />
+        <path d="M0 0h360v330H0z" fill="#dce6d5" stroke="none" />
+        <path d="M0 260q160-25 360 0v70H0z" fill="#b8c795" stroke="none" />
         <path
           d="M170 40q-12-28-35-12-27-14-31 16-24 23 7 26h71q25-18-12-30z"
           fill="#b8bbce"
@@ -39,11 +39,11 @@ export default function Scene({ onSolved, onWrong }: SceneProps) {
           <path
             d="M238 149l49-49 49 49"
             fill="none"
-            stroke="#ef6b68"
+            stroke="#d16a48"
             strokeWidth={10}
           />
           <rect x={277} y={165} width={26} height={46} rx={5} fill="#f3a3bd" />
-          <circle cx={295} cy={190} r={2} fill="#231f3f" />
+          <circle cx={295} cy={190} r={2} fill="#344d3d" />
         </ArtButton>
         <ArtButton
           label="Bụi cây"
@@ -73,8 +73,8 @@ export default function Scene({ onSolved, onWrong }: SceneProps) {
               fill="#ffd66e"
             />
             <path d="M275 239l-4-20m18 18 9-20" fill="none" />
-            <circle cx={270} cy={216} r={5} fill="#fffdf3" />
-            <circle cx={300} cy={214} r={5} fill="#fffdf3" />
+            <circle cx={270} cy={216} r={5} fill="#fffaf0" />
+            <circle cx={300} cy={214} r={5} fill="#fffaf0" />
             <path d="M279 260q8 7 15-2" fill="none" />
           </ArtButton>
         )}

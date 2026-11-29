@@ -27,7 +27,7 @@ export default function Scene({ onSolved, onWrong }: SceneProps) {
         reaction={reaction}
         height={320}
       >
-        <path d="M0 0h360v320H0z" fill="#dff4f3" stroke="none" />
+        <path d="M0 0h360v320H0z" fill="#dce6d5" stroke="none" />
         {[15, 90, 260].map((x, i) => (
           <g key={x}>
             <rect
@@ -36,7 +36,7 @@ export default function Scene({ onSolved, onWrong }: SceneProps) {
               width={64}
               height={90}
               rx={8}
-              fill={i === 1 ? '#b694df' : '#ffda72'}
+              fill={i === 1 ? '#a38aab' : '#ffda72'}
             />
             <path
               d={`M${x + 14} 48h12m12 0h12m-36 23h12m12 0h12`}
@@ -53,7 +53,7 @@ export default function Scene({ onSolved, onWrong }: SceneProps) {
           height={210}
           onPress={() => disturb('road')}
         >
-          <path d="M0 112h360v208H0z" fill="#9eacc4" />
+          <path d="M0 112h360v208H0z" fill="#87968e" />
           <path d="M0 211h360" stroke="#fff8df" strokeDasharray="22 18" />
           <path d="M286 122h64m-50 14h50" stroke="#fff8df" />
         </ArtButton>
@@ -63,9 +63,9 @@ export default function Scene({ onSolved, onWrong }: SceneProps) {
         >
           {[
             { x: 14, y: 142, color: '#ffbd59', name: 'Xe vàng' },
-            { x: 134, y: 142, color: '#ef6b68', name: 'Xe đỏ' },
-            { x: 74, y: 238, color: '#b694df', name: 'Xe tím' },
-            { x: 214, y: 238, color: '#73c892', name: 'Xe xanh' },
+            { x: 134, y: 142, color: '#d16a48', name: 'Xe đỏ' },
+            { x: 74, y: 238, color: '#a38aab', name: 'Xe tím' },
+            { x: 214, y: 238, color: '#7e9c68', name: 'Xe xanh' },
           ].map((car) => (
             <ArtButton
               key={car.name}
@@ -78,9 +78,9 @@ export default function Scene({ onSolved, onWrong }: SceneProps) {
             >
               <g transform={`translate(${car.x} ${car.y})`}>
                 <path d="M4 25l20-25h44l17 25h17v25H4z" fill={car.color} />
-                <path d="M29 6h33l12 20H17z" fill="#dff4f3" />
-                <circle cx={25} cy={49} r={10} fill="#53415b" />
-                <circle cx={82} cy={49} r={10} fill="#53415b" />
+                <path d="M29 6h33l12 20H17z" fill="#dce6d5" />
+                <circle cx={25} cy={49} r={10} fill="#4c6655" />
+                <circle cx={82} cy={49} r={10} fill="#4c6655" />
                 <path d="M94 33h7" stroke="#fff8df" strokeWidth={5} />
               </g>
             </ArtButton>

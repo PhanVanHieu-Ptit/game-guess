@@ -32,7 +32,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
         height={340}
         reaction={reaction}
       >
-        <path d="M0 280h360v60H0z" fill="#e3f4d5" stroke="none" />
+        <path d="M0 280h360v60H0z" fill="#b8c795" stroke="none" />
         <path d="M18 66h68M278 46h59" stroke="#fff" strokeWidth={12} />
         <g
           data-testid="carrying-pole"
@@ -41,7 +41,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
           <path d="M60 150h240" stroke="#c48a3b" strokeWidth={10} />
           {[
             { x: 60, weight: 6, color: '#f3a3bd' },
-            { x: 300, weight: 3, color: '#59b9d5' },
+            { x: 300, weight: 3, color: '#6c9e96' },
           ].map(({ x, weight, color }) => (
             <ArtButton
               key={x}
@@ -58,7 +58,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
                 x={x}
                 y={245}
                 textAnchor="middle"
-                fill="#231f3f"
+                fill="#344d3d"
                 stroke="none"
                 fontSize={19}
                 fontWeight={800}

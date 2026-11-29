@@ -37,7 +37,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
         />
         <path d="M0 302h360v68H0z" fill="#d5c1a9" stroke="none" />
         {!curtain.placed && (
-          <path d="M117 179h162l49 119H130z" fill="#fff1d0" stroke="none" />
+          <path d="M117 179h162l49 119H130z" fill="#f1dfb7" stroke="none" />
         )}
         <ArtButton
           label="Cửa sổ"
@@ -60,10 +60,10 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
           <path
             d="M196 54v143M110 126h173"
             fill="none"
-            stroke="#fff1d0"
+            stroke="#f1dfb7"
             strokeWidth={7}
           />
-          <path d="M139 77h1m-13 32h1m89 61h1m43-13h1" stroke="#fff1d0" />
+          <path d="M139 77h1m-13 32h1m89 61h1m43-13h1" stroke="#f1dfb7" />
         </ArtButton>
         <ArtButton
           label="Mặt trăng"
@@ -107,13 +107,13 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
           <path d="M111 305v27m207-27v27" fill="none" strokeWidth={8} />
           <rect x={111} y={233} width={75} height={47} rx={17} fill="#fff8df" />
           <ellipse cx={146} cy={252} rx={25} ry={21} fill="#ffd0a1" />
-          <path d="M122 248q-2-32 35-16l12 14-20-6-12 7" fill="#53415b" />
+          <path d="M122 248q-2-32 35-16l12 14-20-6-12 7" fill="#4c6655" />
           <path
             d="M134 253q4 3 8 0m7 0q4 3 8 0m-13 10h4"
             fill="none"
             strokeWidth={2.5}
           />
-          <path d="M173 248h140v49H163z" fill="#59b9d5" />
+          <path d="M173 248h140v49H163z" fill="#6c9e96" />
           <path d="M199 260l4 7m28-9l5 8m33-8l5 8" stroke="#fff8df" />
         </ArtButton>
         <g

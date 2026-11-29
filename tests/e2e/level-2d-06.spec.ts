@@ -51,7 +51,7 @@ test('2D-06: tìm cá trong lời nhắn chưa thắng; đưa cá vào giỏ m�
     solution.meta.explanation,
   );
   await expect(page.getByTestId('tet-finale')).toContainText(
-    'Tết vui vì có bạn!',
+    'Ngoại biết trước mọi chuyện?',
   );
   await expect(page.getByTestId('earned-stamp')).toBeVisible();
   await expectLayoutOk(page, '2D-06 kết chặng');

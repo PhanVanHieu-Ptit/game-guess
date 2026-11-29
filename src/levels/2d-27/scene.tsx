@@ -42,10 +42,10 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
         <path
           data-testid="remaining-paper"
           d="M30 60h170l60 60v170H30z"
-          fill="#fffdf3"
+          fill="#fffaf0"
         />
-        <path d="M200 60l60 60" stroke="#ef6b68" strokeWidth={5} />
-        <path d="M50 87h117m-117 25h74" stroke="#dff4f3" strokeWidth={8} />
+        <path d="M200 60l60 60" stroke="#d16a48" strokeWidth={5} />
+        <path d="M50 87h117m-117 25h74" stroke="#dce6d5" strokeWidth={8} />
         {[
           [30, 60],
           [200, 60],
@@ -73,7 +73,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
               cx={x}
               cy={y}
               r={15}
-              fill={corners.includes(index) ? '#73c892' : '#ffda72'}
+              fill={corners.includes(index) ? '#7e9c68' : '#ffda72'}
               strokeWidth={2}
             />
             <text
@@ -83,7 +83,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
               fontSize={18}
               fontWeight={800}
               stroke="none"
-              fill="#231f3f"
+              fill="#344d3d"
             >
               {corners.includes(index) ? '✓' : '·'}
             </text>
@@ -97,8 +97,8 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
           height={88}
           onPress={() => wrong('scrap')}
         >
-          <path d="M248 25h65v65z" fill="#fffdf3" />
-          <path d="M248 25l65 65" stroke="#ef6b68" strokeWidth={5} />
+          <path d="M248 25h65v65z" fill="#fffaf0" />
+          <path d="M248 25l65 65" stroke="#d16a48" strokeWidth={5} />
         </ArtButton>
         <path
           d="M296 181l10 10m-10 0 10-10m7 69l8 8m-8 0 8-8"

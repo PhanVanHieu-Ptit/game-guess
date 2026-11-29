@@ -18,7 +18,7 @@ export default function Scene({ onSolved, onWrong }: SceneProps) {
         height={300}
         reaction={reaction}
       >
-        <path d="M0 0h360v300H0z" fill="#dff4f3" stroke="none" />
+        <path d="M0 0h360v300H0z" fill="#dce6d5" stroke="none" />
         <path d="M0 230h360v70H0z" fill="#ffe1b2" stroke="none" />
         <path d="M12 268h336" stroke="#b47b3c" strokeWidth={6} />
         <ArtButton
@@ -29,7 +29,7 @@ export default function Scene({ onSolved, onWrong }: SceneProps) {
           height={108}
           onPress={onSolved}
         >
-          <rect x={25} y={209} width={77} height={38} rx={9} fill="#ef6b68" />
+          <rect x={25} y={209} width={77} height={38} rx={9} fill="#d16a48" />
           <path d="M35 221h57m-57 13h57" stroke="#ffd66e" strokeWidth={3} />
           <path d="M47 194l27-35" stroke="#b47b3c" strokeWidth={10} />
           <ellipse
@@ -38,7 +38,7 @@ export default function Scene({ onSolved, onWrong }: SceneProps) {
             rx={10}
             ry={13}
             transform="rotate(36 77 155)"
-            fill="#ef6b68"
+            fill="#d16a48"
           />
         </ArtButton>
         <ArtButton
@@ -54,7 +54,7 @@ export default function Scene({ onSolved, onWrong }: SceneProps) {
           <path
             d="M146 129q10 20 17 0 7-14 12 7 10 17 19-7"
             fill="none"
-            stroke="#fffdf3"
+            stroke="#fffaf0"
             strokeWidth={7}
           />
           <path d="M170 118v-19" fill="none" strokeWidth={5} />
@@ -67,7 +67,7 @@ export default function Scene({ onSolved, onWrong }: SceneProps) {
           height={198}
           onPress={() => wrong('lamp')}
         >
-          <path d="M267 154q-28-51 5-90h35q33 39 5 90z" fill="#fffdf3" />
+          <path d="M267 154q-28-51 5-90h35q33 39 5 90z" fill="#fffaf0" />
           <path
             d="M279 76q-19 34-7 55"
             fill="none"
@@ -75,7 +75,7 @@ export default function Scene({ onSolved, onWrong }: SceneProps) {
             strokeWidth={6}
           />
           <path d="M289 166v-25" fill="none" strokeWidth={5} />
-          <path d="M265 166h49l14 62q-39 28-78 0z" fill="#59b9d5" />
+          <path d="M265 166h49l14 62q-39 28-78 0z" fill="#6c9e96" />
           <path d="M257 239h66" strokeWidth={7} />
           <circle cx={317} cy={185} r={9} fill="#ffd66e" />
         </ArtButton>

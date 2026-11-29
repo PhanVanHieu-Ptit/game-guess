@@ -30,8 +30,8 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
         reaction={reaction}
         height={340}
       >
-        <path d="M0 0h360v340H0z" fill="#fff1d0" stroke="none" />
-        <path d="M0 300h360v40H0z" fill="#e3f4d5" stroke="none" />
+        <path d="M0 0h360v340H0z" fill="#f1dfb7" stroke="none" />
+        <path d="M0 300h360v40H0z" fill="#b8c795" stroke="none" />
         <path d="M14 60h145v82H14z" fill="#efb08a" />
         <path
           d="M19 83h135m-135 28h135M54 61v22m56 0v28m-56 0v30"
@@ -39,7 +39,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
         />
         <path
           d="M28 60q15-12 29 0m62 0q15-12 29 0"
-          stroke="#53415b"
+          stroke="#4c6655"
           fill="none"
         />
         <path d="M180 55h145m-122 14h95" stroke="#e4c98a" strokeWidth={6} />
@@ -125,7 +125,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
               fill="none"
             />
             <ellipse cx={251} cy={184} rx={15} ry={10} fill="#a77c55" />
-            <circle cx={258} cy={181} r={2.5} fill="#231f3f" stroke="none" />
+            <circle cx={258} cy={181} r={2.5} fill="#344d3d" stroke="none" />
             <path d="M260 188l8 1" strokeWidth={2} />
           </g>
         </ArtButton>
@@ -146,8 +146,8 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
             />
             <path
               d="M-38-6q3 43 38 43T38-6"
-              fill="#59b9d5"
-              stroke={ash.selected ? '#126b5e' : '#231f3f'}
+              fill="#6c9e96"
+              stroke={ash.selected ? '#126b5e' : '#344d3d'}
               strokeWidth={ash.selected ? 6 : 3.5}
             />
             <ellipse cy={-6} rx={38} ry={16} fill="#b8b2ba" />

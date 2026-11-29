@@ -53,6 +53,7 @@ a.cell:active {
 }
 
 .cell[data-state='revealed'] {
+  color: var(--c-on-primary);
   background: var(--c-primary);
 }
 

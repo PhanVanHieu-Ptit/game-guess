@@ -13,7 +13,7 @@ import touch from '@/engine/stage2d/touch-scene.module.css';
 import local from './scene.module.css';
 
 const SIGNS = [
-  { id: 'a', letter: 'A', text: 'Lối ra ở B.', color: '#59b9d5' },
+  { id: 'a', letter: 'A', text: 'Lối ra ở B.', color: '#6c9e96' },
   { id: 'b', letter: 'B', text: 'Lối ra không ở B.', color: '#f3a3bd' },
   { id: 'c', letter: 'C', text: 'Lối ra không ở A.', color: '#ffd66e' },
 ] as const;
@@ -34,16 +34,16 @@ export default function Scene({ onSolved, onWrong }: SceneProps) {
         height={280}
         reaction={reaction}
       >
-        <path d="M0 0h360v280H0z" fill="#dff4f3" stroke="none" />
-        <path d="M0 231h360v49H0z" fill="#e3f4d5" stroke="none" />
+        <path d="M0 0h360v280H0z" fill="#dce6d5" stroke="none" />
+        <path d="M0 231h360v49H0z" fill="#b8c795" stroke="none" />
         <path d="M8 31q172 61 344 0" fill="none" />
         {[
           { x: 29, y: 38, c: '#f3a3bd' },
           { x: 83, y: 49, c: '#ffd66e' },
-          { x: 137, y: 57, c: '#59b9d5' },
+          { x: 137, y: 57, c: '#6c9e96' },
           { x: 191, y: 60, c: '#f3a3bd' },
           { x: 245, y: 54, c: '#ffd66e' },
-          { x: 299, y: 43, c: '#59b9d5' },
+          { x: 299, y: 43, c: '#6c9e96' },
         ].map(({ x, y, c }) => (
           <path
             key={x}
@@ -58,7 +58,7 @@ export default function Scene({ onSolved, onWrong }: SceneProps) {
           textAnchor="middle"
           fontSize={23}
           fontWeight={800}
-          fill="#231f3f"
+          fill="#344d3d"
           stroke="none"
         >
           HỘI CHỢ
@@ -81,7 +81,7 @@ export default function Scene({ onSolved, onWrong }: SceneProps) {
               />
               <path
                 d={`M${x - 29} 244v-97h58v97`}
-                fill={open && id === 'a' ? '#e3f4d5' : '#fff1d0'}
+                fill={open && id === 'a' ? '#b8c795' : '#f1dfb7'}
               />
               <path d={`M${x} 148v96m-18-55h6m24 0h6`} fill="none" />
               <text
@@ -90,7 +90,7 @@ export default function Scene({ onSolved, onWrong }: SceneProps) {
                 textAnchor="middle"
                 fontSize={25}
                 fontWeight={800}
-                fill="#231f3f"
+                fill="#344d3d"
                 stroke="none"
               >
                 {letter}

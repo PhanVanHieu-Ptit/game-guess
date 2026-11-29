@@ -82,7 +82,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
         height={410}
         reaction={reaction}
       >
-        <path d="M0 0h360v410H0z" fill="#dff4f3" stroke="none" />
+        <path d="M0 0h360v410H0z" fill="#dce6d5" stroke="none" />
         <path d="M180 51v103m-37 5h74" stroke="#126b5e" strokeWidth={9} />
         <g
           transform={`rotate(${last === 'left' ? 5 : last === 'right' ? -5 : 0} 180 51)`}
@@ -109,7 +109,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
               y={29}
               textAnchor="middle"
               fontSize={19}
-              fill="#231f3f"
+              fill="#344d3d"
               stroke="none"
             >
               Đĩa {place === 'left' ? 'trái' : 'phải'}
@@ -120,7 +120,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
               textAnchor="middle"
               fontSize={18}
               fontWeight={800}
-              fill="#231f3f"
+              fill="#344d3d"
               stroke="none"
             >
               <tspan x={place === 'left' ? 79 : 280}>
@@ -132,7 +132,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
             </text>
           </ArtButton>
         ))}
-        <rect x={20} y={171} width={320} height={226} rx={20} fill="#fff1d0" />
+        <rect x={20} y={171} width={320} height={226} rx={20} fill="#f1dfb7" />
         {BALLS.map((ball, index) => {
           const x = 80 + (index % 3) * 100;
           const y = 210 + Math.floor(index / 3) * 74;
@@ -169,11 +169,11 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
                 cx={x}
                 cy={y - 3}
                 r={24}
-                fill={places[index] === 'tray' ? '#59b9d5' : '#b8dedd'}
+                fill={places[index] === 'tray' ? '#6c9e96' : '#b8dedd'}
               />
               <path
                 d={`M${x - 14} ${y - 14}l5-5`}
-                stroke="#fffdf3"
+                stroke="#fffaf0"
                 strokeWidth={4}
               />
               <text
@@ -182,7 +182,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
                 textAnchor="middle"
                 fontSize={24}
                 fontWeight={800}
-                fill="#231f3f"
+                fill="#344d3d"
                 stroke="none"
               >
                 {ball}
@@ -192,7 +192,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
                 y={y + 37}
                 textAnchor="middle"
                 fontSize={17}
-                fill="#231f3f"
+                fill="#344d3d"
                 stroke="none"
               >
                 {names[places[index]]}

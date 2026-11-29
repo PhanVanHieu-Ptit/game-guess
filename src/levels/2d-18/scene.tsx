@@ -26,7 +26,7 @@ function Buffalo({
       <ellipse rx={27} ry={17} fill="#a5a7bc" />
       <path
         d="M13-13q-5-18-16-18 0 18 15 20m17-2q7-18 19-18-2 18-18 20"
-        fill="#fff1d0"
+        fill="#f1dfb7"
       />
       <ellipse cx={23} cy={-3} rx={16} ry={19} fill="#b8bbce" />
       <path d="M19-5v1m10-1v1" strokeWidth={3} />
@@ -62,7 +62,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
         height={420}
         reaction={reaction}
       >
-        <path d="M0 0h360v420H0z" fill="#e3f4d5" stroke="none" />
+        <path d="M0 0h360v420H0z" fill="#b8c795" stroke="none" />
         <g
           {...giveBack.targetProps}
           aria-disabled={false}
@@ -80,14 +80,14 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
             width={112}
             height={104}
             rx={16}
-            fill="#fff1d0"
+            fill="#f1dfb7"
           />
           <text
             x={286}
             y={42}
             textAnchor="middle"
             fontSize={16}
-            fill="#231f3f"
+            fill="#344d3d"
             stroke="none"
           >
             Hàng xóm
@@ -136,13 +136,13 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
                 x={x}
                 y={158}
                 small
-                shirt={x === 72 ? '#f3a3bd' : '#59b9d5'}
+                shirt={x === 72 ? '#f3a3bd' : '#6c9e96'}
               />
               <text
                 x={x}
                 y={233}
                 textAnchor="middle"
-                fill="#231f3f"
+                fill="#344d3d"
                 stroke="none"
                 fontSize={18}
               >

@@ -43,6 +43,7 @@
   cursor: pointer;
 }
 .keys button[type='submit'] {
+  color: var(--c-on-primary);
   background: var(--c-primary);
 }
 .keys button:disabled {

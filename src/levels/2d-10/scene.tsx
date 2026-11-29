@@ -45,9 +45,9 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
         reaction={reaction}
       >
         {/* Nền bờ cỏ và dòng suối */}
-        <path d="M0 0h360v210H0z" fill="#dff4f3" stroke="none" />
-        <path d="M0 70q180-20 360 0v140H0z" fill="#e3f4d5" stroke="none" />
-        <path d="M0 160q180-15 360 0v50H0z" fill="#a7e3db" stroke="none" />
+        <path d="M0 0h360v210H0z" fill="#dce6d5" stroke="none" />
+        <path d="M0 70q180-20 360 0v140H0z" fill="#b8c795" stroke="none" />
+        <path d="M0 160q180-15 360 0v50H0z" fill="#9ec3ae" stroke="none" />
         <path
           d="M0 160q180-15 360 0"
           stroke="#7dc6bd"
@@ -56,7 +56,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
         />
 
         {/* Cây cỏ và hoa nhỏ bên đường */}
-        <g fill="#73c892" stroke="none">
+        <g fill="#7e9c68" stroke="none">
           <ellipse cx={25} cy={60} rx={18} ry={10} />
           <ellipse cx={335} cy={55} rx={22} ry={12} />
         </g>
@@ -96,7 +96,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
               {/* Mỏ vịt cam */}
               <path d="M25-9q10 3 0 7z" fill="#ff7a29" />
               {/* Mắt vịt đen lay láy */}
-              <circle cx="19" cy="-10" r="2.5" fill="#231f3f" stroke="none" />
+              <circle cx="19" cy="-10" r="2.5" fill="#344d3d" stroke="none" />
               <circle cx="18.5" cy="-11" r="0.8" fill="#ffffff" stroke="none" />
               {counted.includes(index) && (
                 <text

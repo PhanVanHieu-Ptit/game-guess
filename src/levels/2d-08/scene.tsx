@@ -83,8 +83,8 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
           />
 
           {/* Dải nẹp kim loại vàng */}
-          <rect x={125} y={75} width={16} height={95} fill="#ffcf63" />
-          <rect x={219} y={75} width={16} height={95} fill="#ffcf63" />
+          <rect x={125} y={75} width={16} height={95} fill="#dfb657" />
+          <rect x={219} y={75} width={16} height={95} fill="#dfb657" />
 
           {/* Nhãn chữ BÍ MẬT dán trên rương */}
           <rect
@@ -94,7 +94,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
             height={32}
             rx={6}
             fill="#fff8df"
-            stroke="#231f3f"
+            stroke="#344d3d"
             strokeWidth={2.5}
           />
           <text
@@ -103,7 +103,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
             textAnchor="middle"
             fontSize={18}
             fontWeight={900}
-            fill="#ef6b68"
+            fill="#d16a48"
             stroke="none"
             letterSpacing="2"
           >
@@ -115,11 +115,11 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
           <path
             d="M174 95a6 6 0 0 1 12 0v5h-12z"
             fill="none"
-            stroke="#231f3f"
+            stroke="#344d3d"
             strokeWidth={2.5}
           />
-          <circle cx={180} cy={97} r={2.5} fill="#231f3f" stroke="none" />
-          <path d="M180 97v4" stroke="#231f3f" strokeWidth={2} />
+          <circle cx={180} cy={97} r={2.5} fill="#344d3d" stroke="none" />
+          <path d="M180 97v4" stroke="#344d3d" strokeWidth={2} />
         </ArtButton>
       </PuzzleArt>
 

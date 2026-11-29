@@ -25,9 +25,9 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
         height={330}
         reaction={reaction}
       >
-        <path d="M0 0h360v330H0z" fill="#dff4f3" stroke="none" />
-        <path d="M0 220q180-20 360 0v110H0z" fill="#59b9d5" stroke="none" />
-        <path d="M0 210h65l-7 120H0m302-120h58v120h-60z" fill="#73c892" />
+        <path d="M0 0h360v330H0z" fill="#dce6d5" stroke="none" />
+        <path d="M0 220q180-20 360 0v110H0z" fill="#6c9e96" stroke="none" />
+        <path d="M0 210h65l-7 120H0m302-120h58v120h-60z" fill="#7e9c68" />
         <path
           d="M84 284q12-9 24 0t24 0m70 20q12-9 24 0t24 0m-74-50q12-9 24 0t24 0"
           fill="none"
@@ -40,8 +40,8 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
         />
         <path d="M80 243v-98m196 98V145" stroke="#438a63" strokeWidth={8} />
         <path d="M302 98h52v84h-52z" fill="#ffda72" />
-        <path d="M296 99l33-29 29 29z" fill="#ef6b68" />
-        <path d="M322 182v-30h17v30" fill="#b694df" />
+        <path d="M296 99l33-29 29 29z" fill="#d16a48" />
+        <path d="M322 182v-30h17v30" fill="#a38aab" />
         <g
           transform={`translate(${hold.progress * 256} 0)`}
           data-crossing={
@@ -61,7 +61,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
               height={89}
               onPress={() => wrong('child')}
             >
-              <Kid x={44} y={161} shirt="#ef6b68" />
+              <Kid x={44} y={161} shirt="#d16a48" />
             </ArtButton>
           </g>
         </g>
@@ -76,14 +76,14 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
           <path
             d="M112 291q13-15 26 0m-35 6-9-6m53 6 9-6"
             fill="none"
-            stroke="#dff4f3"
+            stroke="#dce6d5"
             strokeWidth={5}
           />
         </ArtButton>
         <g {...hold.holdProps} aria-label="Cây tre tay vịn" data-touch-target>
           <path
             d="M52 135l253-5"
-            stroke={hold.holding ? '#ffbd59' : '#73c892'}
+            stroke={hold.holding ? '#ffbd59' : '#7e9c68'}
             strokeWidth={13}
           />
           {[78, 122, 166, 210, 254, 296].map((x) => (

@@ -36,8 +36,8 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
         height={300}
         reaction={reaction}
       >
-        <path d="M0 0h360v300H0z" fill="#dff4f3" stroke="none" />
-        <path d="M0 270h360v30H0z" fill="#e3f4d5" stroke="none" />
+        <path d="M0 0h360v300H0z" fill="#dce6d5" stroke="none" />
+        <path d="M0 270h360v30H0z" fill="#b8c795" stroke="none" />
         <circle cx={48} cy={45} r={22} fill="#ffd66e" />
         <path
           d="M48 12V5m0 80v-7M15 45H8m80 0h-7M23 20l-6-6m62 62-6-6"
@@ -63,7 +63,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
                 x={306}
                 y={277 - i * 48}
                 fontSize={19}
-                fill="#231f3f"
+                fill="#344d3d"
                 stroke="none"
               >
                 {i} m
@@ -87,8 +87,8 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
             stroke="#b47b3c"
           />
           <path d="M147 237l-2-19m12 23 9-18" fill="none" />
-          <circle cx={145} cy={216} r={4} fill="#231f3f" stroke="none" />
-          <circle cx={167} cy={220} r={4} fill="#231f3f" stroke="none" />
+          <circle cx={145} cy={216} r={4} fill="#344d3d" stroke="none" />
+          <circle cx={167} cy={220} r={4} fill="#344d3d" stroke="none" />
           <path d="M155 250q5 5 10-1" fill="none" strokeWidth={2} />
         </g>
       </PuzzleArt>

@@ -79,7 +79,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
         height={340}
         reaction={reaction}
       >
-        <path d="M0 0h360v340H0z" fill="#dff4f3" stroke="none" />
+        <path d="M0 0h360v340H0z" fill="#dce6d5" stroke="none" />
         <circle cx={46} cy={47} r={24} fill="#ffda72" stroke="none" />
         <path d="M0 300q180-36 360 0v40H0z" fill="#cfe8b8" stroke="none" />
         <ArtButton
@@ -97,7 +97,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
             />
             <path
               d="M85 163q-37-34-7-65-12-41 30-45 18-41 60-23 42-25 68 11 51-1 53 44 35 34 4 65-13 35-60 22-51 27-78-4-45 20-70-5z"
-              fill="#73c892"
+              fill="#7e9c68"
             />
             <path
               d="M110 99q20-14 39 0m47-30q20-15 39 0m-28 70q20-14 39 0"
@@ -120,7 +120,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
           >
             <path
               d="M252 113q-23-4-23 21 2 29 25 16 26-15 9-34z"
-              fill="#ffcf63"
+              fill="#dfb657"
             />
             <path d="M253 115l6-13m-2 6q14-15 22-3-9 11-22 3" fill="#329d79" />
           </ArtButton>
@@ -134,7 +134,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
             height={88}
             onPress={() => attempt('child')}
           >
-            <Kid x={74} y={247} shirt="#b694df" />
+            <Kid x={74} y={247} shirt="#a38aab" />
           </ArtButton>
         </g>
         <g
@@ -149,7 +149,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
             height={60}
             rx={18}
             fill={basket.placed ? 'transparent' : '#fff8df'}
-            stroke={basket.placed ? 'none' : '#231f3f'}
+            stroke={basket.placed ? 'none' : '#344d3d'}
             strokeDasharray="6 7"
           />
           <ellipse

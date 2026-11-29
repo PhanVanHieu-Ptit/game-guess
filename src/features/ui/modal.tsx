@@ -25,11 +25,13 @@ export function Modal({
 }: ModalProps) {
   const ref = useRef<HTMLDialogElement>(null);
   const panelRef = useRef<HTMLDivElement>(null);
+  const pointerStartedInside = useRef(false);
 
   useEffect(() => {
     const dialog = ref.current;
     if (!dialog) return;
     if (open && !dialog.open) {
+      pointerStartedInside.current = false;
       dialog.showModal();
       // Lấy nét vào khung nội dung để trình đọc màn hình đọc tên hộp thoại trước; Tab kế tiếp tới nút đầu tiên.
       // (Mặc định trình duyệt lấy nét vào nút đầu tiên, hiện vòng lấy nét dù người dùng vừa chạm tay.)
@@ -61,6 +63,19 @@ export function Modal({
           // -1: nhận nét bằng mã (ở useEffect trên) nhưng không nằm trong thứ tự Tab.
           tabIndex={-1}
           className={variant === 'full' ? styles.fullPanel : styles.sheetPanel}
+          onPointerDownCapture={() => {
+            pointerStartedInside.current = true;
+          }}
+          onClickCapture={(event) => {
+            // Giữ/kéo ở cảnh có thể mở hộp khi ngón tay chưa thả. Click tổng hợp
+            // từ lượt chạm đó không được kích hoạt nút mới nằm dưới ngón tay.
+            const fromPointer = event.detail > 0;
+            if (fromPointer && !pointerStartedInside.current) {
+              event.preventDefault();
+              event.stopPropagation();
+            }
+            pointerStartedInside.current = false;
+          }}
         >
           {children}
         </div>

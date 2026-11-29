@@ -46,13 +46,13 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
         height={240}
         reaction={reaction}
       >
-        <path d="M0 0h360v240H0z" fill="#dff4f3" stroke="none" />
-        <path d="M0 20h360v39H0z" fill="#ef6b68" />
+        <path d="M0 0h360v240H0z" fill="#dce6d5" stroke="none" />
+        <path d="M0 20h360v39H0z" fill="#d16a48" />
         {[0, 1, 2, 3, 4, 5].map((i) => (
           <path
             key={i}
             d={`M${i * 60 + 12} 21v36`}
-            stroke="#fffdf3"
+            stroke="#fffaf0"
             strokeWidth={24}
           />
         ))}
@@ -66,7 +66,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
           height={118}
           onPress={() => wrong('cake')}
         >
-          <ellipse cx={99} cy={190} rx={63} ry={12} fill="#fffdf3" />
+          <ellipse cx={99} cy={190} rx={63} ry={12} fill="#fffaf0" />
           <path
             d="M46 148q-9-51 49-50 58-5 59 50v31q-53 22-108 0z"
             fill="#ffd66e"
@@ -86,9 +86,9 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
           strokeWidth={8}
         />
         <path d="M207 103h108l12 89q-65 18-132 0z" fill="#f3a3bd" />
-        <circle cx={229} cy={110} r={4} fill="#fffdf3" />
-        <circle cx={294} cy={110} r={4} fill="#fffdf3" />
-        <path d="M244 145h36m-28 13h20" stroke="#fffdf3" strokeWidth={5} />
+        <circle cx={229} cy={110} r={4} fill="#fffaf0" />
+        <circle cx={294} cy={110} r={4} fill="#fffaf0" />
+        <path d="M244 145h36m-28 13h20" stroke="#fffaf0" strokeWidth={5} />
       </PuzzleArt>
       <PriceWorkshop onProgress={onProgress} onSolved={onSolved} />
       <p className={styles.note}>

@@ -13,9 +13,9 @@
 
 .chapter {
   margin: 2px 0 0;
-  color: #a22e3a;
-  font-size: 1rem;
-  font-weight: 700;
+  color: var(--c-teal);
+  font-size: 16px;
+  font-weight: 600;
   text-align: center;
 }
 

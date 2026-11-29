@@ -7,7 +7,7 @@ import {
   chapterProgress,
   replayChallenge,
 } from '@/domain/progress/journey';
-import { JourneyCard } from '@/features/journey/journey-card';
+import { JourneyCard, StampCollection } from '@/features/journey/journey-card';
 import { PrizeLadder } from '@/features/journey/prize-ladder';
 import {
   campaignScore,
@@ -100,25 +100,6 @@ export function ResultView({
           : (flavorOf(meta.id)?.[1] ?? strings.result.solvedLead)}
       </p>
 
-      <div className={styles.scoreCard} aria-label="Điểm chinh phục">
-        <p>
-          {isCheckpoint(meta.ordinal)
-            ? 'Màn chốt · điểm gấp đôi'
-            : 'Điểm lượt này'}
-        </p>
-        <strong data-testid="run-score">
-          {formatScore(runScore(meta.ordinal, status, hintsUsed))} điểm
-        </strong>
-        <p>
-          Tổng tốt nhất:{' '}
-          <b data-testid="result-campaign-score">
-            {formatScore(campaignScore(LEVEL_METAS, results))}
-          </b>{' '}
-          điểm
-        </p>
-        {revealed && <p>Chơi lại để lấy điểm và nhận danh hiệu.</p>}
-      </div>
-
       <div className={styles.nextCard}>
         {next ? (
           <ButtonLink block variant="primary" href={`/play/${next.id}`}>
@@ -137,6 +118,44 @@ export function ResultView({
             ? `Bước lên cấp ${chapterIndex(next.ordinal) + 1} · ${nextChapter.rank}. ${nextChapter.brief}`
             : flavorOf(meta.id)?.[2]}
         </p>
+      </div>
+
+      {progress.earned && isCheckpoint(meta.ordinal) && (
+        <section className={styles.fragment} aria-label="Mảnh thư của ngoại">
+          <p className={styles.cardLabel}>
+            Tìm thấy mảnh thư {chapterIndex(meta.ordinal) + 1}/7
+          </p>
+          <blockquote>“{chapter.fragment}”</blockquote>
+        </section>
+      )}
+      {!next && (
+        <div className={styles.epilogue}>
+          <strong>Bí mật cuối ngõ</strong>
+          <p>
+            Không ai lấy cuốn sổ. Ngoại nhờ cả xóm bày cuộc truy tìm để bạn gặp
+            lại mọi người. Những việc nhỏ bạn vừa làm chính là các câu chuyện
+            mới trong cuốn sổ.
+          </p>
+          <StampCollection />
+        </div>
+      )}
+      <div className={styles.scoreCard} aria-label="Điểm chinh phục">
+        <p>
+          {isCheckpoint(meta.ordinal)
+            ? 'Màn chốt · điểm gấp đôi'
+            : 'Điểm lượt này'}
+        </p>
+        <strong data-testid="run-score">
+          {formatScore(runScore(meta.ordinal, status, hintsUsed))} điểm
+        </strong>
+        <p>
+          Tổng tốt nhất:{' '}
+          <b data-testid="result-campaign-score">
+            {formatScore(campaignScore(LEVEL_METAS, results))}
+          </b>{' '}
+          điểm
+        </p>
+        {revealed && <p>Chơi lại để lấy điểm và nhận danh hiệu.</p>}
       </div>
 
       {progress.earned && (
@@ -169,9 +188,12 @@ export function ResultView({
 
       {meta.ordinal === 6 && !revealed && (
         <div className={styles.feast} data-testid="tet-finale">
-          <span aria-hidden="true">🧧 🥭 🐓 🐟</span>
-          <strong>Tết vui vì có bạn!</strong>
-          <p>Ngoại mời con vào mâm. Một chuyến về nhà, sáu chuyện để kể.</p>
+          <span aria-hidden="true">✉</span>
+          <strong>Ngoại biết trước mọi chuyện?</strong>
+          <p>
+            Mảnh thư đầu tiên đã tìm thấy. Nhưng cuốn sổ đâu? Cô bán cam ngoài
+            chợ có vẻ biết nhiều hơn cô nói.
+          </p>
         </div>
       )}
 

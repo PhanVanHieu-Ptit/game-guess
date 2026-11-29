@@ -1,6 +1,8 @@
 # Lắt Léo
 
-Game đố mẹo tiếng Việt: 42 màn phiêu lưu, Đấu trí 60 giây và một bộ câu chung mỗi ngày. Mở link là chơi, không cần tài khoản.
+Game đố mẹo tiếng Việt: truy tìm cuốn sổ bí mật của ngoại qua 42 màn, 7 chương và 7 mảnh thư. Đồ họa truyện tranh với bối cảnh xóm nhỏ Việt Nam. Có thêm Đấu trí 60 giây và một bộ câu chung mỗi ngày; mở link là chơi, không cần tài khoản.
+
+Lời dẫn và câu nối giữa các màn nằm trong `src/levels/flavor.ts`, theo thứ tự `ordinal` của chiến dịch. Mảnh thư mở sau khi hoàn thành cả sáu màn trong chương, lưu theo tiến trình hiện có trên thiết bị. Có thể đọc lại các mảnh đã tìm thấy trong hộ chiếu ở trang chủ hoặc trang chọn màn.
 
 ## Chạy dự án
 

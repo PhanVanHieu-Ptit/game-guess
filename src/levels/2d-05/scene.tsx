@@ -46,7 +46,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
       >
         <path
           d="M0 0h360v320H0z"
-          fill={cloud.placed ? '#dff4f3' : '#b8c7dd'}
+          fill={cloud.placed ? '#dce6d5' : '#b2bdad'}
           stroke="none"
         />
         <g
@@ -61,12 +61,12 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
             height={110}
             rx={28}
             fill="transparent"
-            stroke={cloud.selected ? '#fffdf3' : 'none'}
+            stroke={cloud.selected ? '#fffaf0' : 'none'}
             strokeDasharray="6 7"
           />
         </g>
         <g className={tet.sun}>
-          <circle cx={258} cy={65} r={30} fill="#ffcf63" />
+          <circle cx={258} cy={65} r={30} fill="#dfb657" />
           <path
             d="M258 18V8m0 101v12m-47-56h-13m107 0h13m-94-33-9-9m77 9 9-9m-77 75-9 9m77-9 9 9"
             stroke="#e3a42c"
@@ -81,8 +81,8 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
           height={90}
           onPress={() => reject('roof')}
         >
-          <path d="M70 320v-72l110-58 110 58v72" fill="#fff1d0" />
-          <path d="M35 254l145-83 145 83-17 22-128-68-128 68z" fill="#ef6b68" />
+          <path d="M70 320v-72l110-58 110 58v72" fill="#f1dfb7" />
+          <path d="M35 254l145-83 145 83-17 22-128-68-128 68z" fill="#d16a48" />
           <path
             d="M86 236l16 20m26-45 16 21m72-21-16 21m72 4-16 20"
             stroke="#bd5057"
@@ -116,28 +116,28 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
             />
             <path
               d="M154 153q-36-48-49-20 6 21 40 33-49-16-48 6 11 17 51 6"
-              fill="#59b9d5"
+              fill="#6c9e96"
             />
             <path
               d="M146 153q18-26 43-9l17 14q4 31-30 31-29 0-30-36z"
               fill="#fff8df"
             />
-            <path d="M157 159q26-10 23 16-18 8-23-16" fill="#ffcf63" />
+            <path d="M157 159q26-10 23 16-18 8-23-16" fill="#dfb657" />
             <path
               d="M194 125q-13-17-18-7-14-13-17-1-14-2-10 11l26 15"
-              fill="#ef6b68"
+              fill="#d16a48"
             />
-            <circle cx={187} cy={137} r={19} fill="#ef6b68" />
+            <circle cx={187} cy={137} r={19} fill="#d16a48" />
             <path
               d={
                 crowed
                   ? 'M206 124l21 4-20 9m0 2 18 10-19 1'
                   : 'M206 132l18 8-18 7'
               }
-              fill="#ffcf63"
+              fill="#dfb657"
             />
             {cloud.placed ? (
-              <circle cx={192} cy={132} r={3} fill="#231f3f" stroke="none" />
+              <circle cx={192} cy={132} r={3} fill="#344d3d" stroke="none" />
             ) : (
               <path d="M186 133q6 6 12 0" fill="none" />
             )}
@@ -150,7 +150,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
             fontSize={26}
             fontWeight={800}
             stroke="none"
-            fill="#53415b"
+            fill="#4c6655"
             className={tet.float}
           >
             z Z
@@ -174,8 +174,8 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
         >
           <path
             d="M-65 15q-16-27 11-38 0-27 27-23 16-23 36-3 30-12 38 13 32-2 30 25 21 25-11 34h-106z"
-            fill="#fffdf3"
-            stroke={cloud.selected ? '#126b5e' : '#53415b'}
+            fill="#fffaf0"
+            stroke={cloud.selected ? '#126b5e' : '#4c6655'}
             className={tet.cloud}
           />
           <rect

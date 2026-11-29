@@ -36,11 +36,11 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
         height={300}
         reaction={reaction}
       >
-        <path d="M0 0h360v300H0z" fill="#dff4f3" stroke="none" />
+        <path d="M0 0h360v300H0z" fill="#dce6d5" stroke="none" />
         <path d="M0 264h360v36H0z" fill="#ffe1b2" stroke="none" />
         <path
           d="M180 82v172m-59 10h118l-23-20h-72z"
-          fill="#59b9d5"
+          fill="#6c9e96"
           strokeWidth={8}
         />
         <path
@@ -48,7 +48,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
           fill="none"
         />
         <circle cx={180} cy={82} r={12} fill="#f3a3bd" />
-        <path d="M15 216q50 36 100 0zm230 0q50 36 100 0z" fill="#59b9d5" />
+        <path d="M15 216q50 36 100 0zm230 0q50 36 100 0z" fill="#6c9e96" />
         <ArtButton
           label="Rổ cam trên cân"
           x={25}
@@ -92,7 +92,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
           textAnchor="middle"
           fontSize={28}
           fontWeight={800}
-          fill="#231f3f"
+          fill="#344d3d"
           stroke="none"
         >
           3 kg

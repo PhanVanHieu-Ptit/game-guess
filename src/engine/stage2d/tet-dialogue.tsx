@@ -11,7 +11,12 @@ export function TetDialogue({
 }) {
   return (
     <p className={styles.dialogue} role="status" aria-live="polite">
-      <strong>{speaker}</strong> {children}
+      <span className={styles.portrait} aria-hidden="true">
+        {speaker.replace(':', '').slice(0, 1)}
+      </span>
+      <span>
+        <strong>{speaker}</strong> {children}
+      </span>
     </p>
   );
 }

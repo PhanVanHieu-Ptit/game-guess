@@ -46,7 +46,7 @@ export default function Scene({ onSolved, onWrong }: SceneProps) {
         height={330}
         reaction={reaction}
       >
-        <path d="M0 0h360v330H0z" fill="#dff4f3" stroke="none" />
+        <path d="M0 0h360v330H0z" fill="#dce6d5" stroke="none" />
         <path
           d="M9 307q165-18 342 0"
           stroke="#70bb87"
@@ -78,7 +78,7 @@ export default function Scene({ onSolved, onWrong }: SceneProps) {
               width={144}
               height={104}
               rx={18}
-              fill="#fffdf3"
+              fill="#fffaf0"
             />
             <circle
               cx={card.x + 72}
