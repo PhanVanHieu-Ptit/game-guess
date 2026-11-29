@@ -26,7 +26,7 @@ export default function Scene({ onSolved, onWrong }: SceneProps) {
         height={260}
         reaction={reaction}
       >
-        <path d="M0 0h360v260H0z" fill="#dff4f3" stroke="none" />
+        <path d="M0 0h360v260H0z" fill="#dce6d5" stroke="none" />
         <path d="M0 216h360v44H0z" fill="#ffe1b2" stroke="none" />
         <path
           d="M41 232v-49h109v49m-99-16h86"
@@ -47,8 +47,8 @@ export default function Scene({ onSolved, onWrong }: SceneProps) {
           d="M54 81q-3-43 37-42 41 2 39 44l-21-21q-19 16-55 19z"
           fill="#b8bbce"
         />
-        <circle cx={76} cy={88} r={10} fill="#fffdf3" />
-        <circle cx={106} cy={88} r={10} fill="#fffdf3" />
+        <circle cx={76} cy={88} r={10} fill="#fffaf0" />
+        <circle cx={106} cy={88} r={10} fill="#fffaf0" />
         <path d="M86 87h10m-12 20q8 7 16 0" fill="none" strokeWidth={2.5} />
         <ArtButton
           label="Cuốn lịch chưa điền ngày"
@@ -64,9 +64,9 @@ export default function Scene({ onSolved, onWrong }: SceneProps) {
             width={117}
             height={147}
             rx={12}
-            fill="#fffdf3"
+            fill="#fffaf0"
           />
-          <path d="M212 90h115V68q0-12-12-12h-91q-12 0-12 12z" fill="#ef6b68" />
+          <path d="M212 90h115V68q0-12-12-12h-91q-12 0-12 12z" fill="#d16a48" />
           <path d="M239 44v26m60-26v26" strokeWidth={7} />
           <path
             d="M239 128h59m-59 27h59m-59 27h35"

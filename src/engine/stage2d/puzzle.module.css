@@ -10,7 +10,10 @@
   width: 100%;
   overflow: hidden;
   border-radius: 20px;
-  background: #fff1d0;
+  background: #efe7ce;
+  box-shadow:
+    0 0 0 1px #d2d6bf,
+    0 4px 14px #344d3d08;
 }
 
 .art [role='button'] {

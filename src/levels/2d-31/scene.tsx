@@ -51,7 +51,7 @@ function Basket({ count }: { count: number }) {
         textAnchor="middle"
         fontSize={23}
         fontWeight={800}
-        fill="#231f3f"
+        fill="#344d3d"
         stroke="none"
       >
         {count} bánh
@@ -184,8 +184,8 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
         height={390}
         reaction={reaction}
       >
-        <path d="M0 0h360v390H0z" fill="#dff4f3" stroke="none" />
-        <path d="M0 207h360v183H0z" fill="#e3f4d5" stroke="none" />
+        <path d="M0 0h360v390H0z" fill="#dce6d5" stroke="none" />
+        <path d="M0 207h360v183H0z" fill="#b8c795" stroke="none" />
         {[0, 1, 2].map((kid) => (
           <ArtButton
             key={kid}
@@ -201,14 +201,14 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
             <Kid
               x={kidX(kid)}
               y={237}
-              shirt={['#59b9d5', '#ef6b68', '#ffd66e'][kid]}
+              shirt={['#6c9e96', '#d16a48', '#ffd66e'][kid]}
             />
             <text
               x={kidX(kid)}
               y={228}
               textAnchor="middle"
               fontSize={19}
-              fill="#231f3f"
+              fill="#344d3d"
               stroke="none"
             >
               Bé {kid + 1}

@@ -62,33 +62,55 @@ export function HomeActions() {
 
   return (
     <nav className={styles.menu} aria-label={strings.home.menuLabel}>
-      {primary}
-      {hydrated && (
-        <JourneyCard ordinal={target?.ordinal ?? LEVEL_METAS.length} />
-      )}
-      <PrizeLadder />
+      <section className={styles.adventure} aria-label="Cuộc truy tìm cuốn sổ">
+        <div className={styles.adventureHeader}>
+          <span className={styles.modeIcon} aria-hidden="true">
+            ✳
+          </span>
+          <div>
+            <p className={styles.modeLabel}>CHẾ ĐỘ CỐT TRUYỆN</p>
+            <h2>Đi tìm bí mật của ngoại</h2>
+          </div>
+        </div>
+        <p className={styles.adventureCopy}>
+          Không chỉ trả lời. Chạm, kéo, đổi góc nhìn và tìm những điều đang bị
+          giấu.
+        </p>
+        {primary}
+        {hydrated && (
+          <JourneyCard ordinal={target?.ordinal ?? LEVEL_METAS.length} />
+        )}
+      </section>
       <Link className={styles.rush} data-touch-target href="/rush">
-        <span className={styles.rushEyebrow}>⚡ THỬ THÁCH TỐC ĐỘ</span>
+        <span className={styles.rushEyebrow}>
+          <span aria-hidden="true">ϟ</span> ĐẤU TRÍ 60 GIÂY
+        </span>
         <span className={styles.rushTitle}>
           60 giây.
           <br />
-          Bạn tỉnh được bao lâu?
+          Nhanh hơn cái bẫy.
         </span>
         <span className={styles.rushHint}>
           3 mạng · 6 kiểu bẫy · Combo tăng điểm
         </span>
-        <span className={styles.rushCta}>
-          Vào đấu trí ngay <span aria-hidden="true">↗</span>
-        </span>
+        <span className={styles.rushCta}>Vào đấu trí ngay</span>
       </Link>
-      <StampCollection />
       <Link className={styles.daily} data-touch-target href="/daily">
         <span className={styles.dailyTitle}>{strings.home.daily}</span>
         <span className={styles.dailyHint}>{strings.home.dailyHint}</span>
       </Link>
-      <ButtonLink block href="/levels">
-        {strings.home.levels}
-      </ButtonLink>
+      <div className={styles.extras}>
+        <ButtonLink block href="/levels">
+          {strings.home.levels}
+        </ButtonLink>
+        <details className={styles.journal}>
+          <summary data-touch-target>Hồ sơ hành trình & thang điểm</summary>
+          <PrizeLadder />
+        </details>
+      </div>
+      <div className={styles.passport}>
+        <StampCollection />
+      </div>
       <StorageNotice />
     </nav>
   );

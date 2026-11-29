@@ -30,13 +30,13 @@ function Label({ fruit, x, y }: { fruit: Fruit; x: number; y: number }) {
           fruit === 'orange'
             ? '#ffd66e'
             : fruit === 'pomelo'
-              ? '#e3f4d5'
+              ? '#b8c795'
               : '#f3a3bd'
         }
       />
       <text
         textAnchor="middle"
-        fill="#231f3f"
+        fill="#344d3d"
         stroke="none"
         fontSize={17}
         fontWeight={800}
@@ -145,7 +145,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
         height={434}
         reaction={reaction}
       >
-        <path d="M0 0h360v434H0z" fill="#e3f4d5" stroke="none" />
+        <path d="M0 0h360v434H0z" fill="#b8c795" stroke="none" />
         <path d="M0 305h360v129H0z" fill="#ffe1b2" stroke="none" />
         <Kid x={52} y={22} shirt="#b7a0dc" />
         <path d="M27 28q25-32 50 0z" fill="#ffd66e" />
@@ -155,7 +155,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
           textAnchor="middle"
           fontSize={19}
           fontWeight={800}
-          fill="#231f3f"
+          fill="#344d3d"
           stroke="none"
         >
           Nhãn nào cũng SAI!
@@ -186,7 +186,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
             y={108}
             textAnchor="middle"
             fontSize={17}
-            fill="#231f3f"
+            fill="#344d3d"
             stroke="none"
           >
             Chỉ lấy một quả
@@ -204,7 +204,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
           >
             <path
               d={`M${CENTERS[index] - 23} 187l-9-19h64l-9 19q39 105-23 112-62-7-23-112z`}
-              fill="#fff1d0"
+              fill="#f1dfb7"
             />
             <path
               d={`M${CENTERS[index] - 26} 188h52`}
@@ -218,7 +218,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
                 y={153}
                 textAnchor="middle"
                 fontSize={16}
-                fill="#231f3f"
+                fill="#344d3d"
                 stroke="none"
               >
                 {label === 'mixed' ? (
@@ -242,7 +242,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
           y={334}
           textAnchor="middle"
           fontSize={16}
-          fill="#231f3f"
+          fill="#344d3d"
           stroke="none"
         >
           Nhãn mới

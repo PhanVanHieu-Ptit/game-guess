@@ -47,7 +47,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
         <path d="M55 53l25-23m211 181l15-15" stroke="#fff" strokeWidth={7} />
         <g transform={mirror ? 'translate(360 0) scale(-1 1)' : undefined}>
           <circle cx={180} cy={118} r={88} fill="#ffd66e" />
-          <circle cx={180} cy={118} r={78} fill="#fffdf3" />
+          <circle cx={180} cy={118} r={78} fill="#fffaf0" />
           {Array.from({ length: 12 }, (_, i) => {
             const angle = ((i + 1) * Math.PI) / 6;
             return (
@@ -57,7 +57,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
                 y={125 - 64 * Math.cos(angle)}
                 fontSize={18}
                 textAnchor="middle"
-                fill="#231f3f"
+                fill="#344d3d"
                 stroke="none"
                 fontWeight={800}
               >
@@ -65,9 +65,9 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
               </text>
             );
           })}
-          <path d="M180 118l47.63 27.5" stroke="#ef6b68" strokeWidth={5} />
+          <path d="M180 118l47.63 27.5" stroke="#d16a48" strokeWidth={5} />
           <path d="M180 118l-35.71 13" strokeWidth={8} />
-          <circle cx={180} cy={118} r={5} fill="#231f3f" />
+          <circle cx={180} cy={118} r={5} fill="#344d3d" />
         </g>
         <ArtButton
           label="Đồng hồ trong gương"

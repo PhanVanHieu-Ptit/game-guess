@@ -106,8 +106,27 @@ export function StampCollection() {
         })}
       </div>
       <p className={styles.caption}>
-        Qua 6 màn nhận dấu hành trình. Giải đủ cả 6 để nhận danh hiệu.
+        Qua mỗi chương, nhận một dấu và tìm thêm một mảnh thư.
       </p>
+      <details className={styles.letter}>
+        <summary data-touch-target>Đọc thư của ngoại · {earned}/7 mảnh</summary>
+        <ol>
+          {CHAPTERS.map((chapter, index) => {
+            const found = chapterProgress(LEVEL_METAS, results, index).earned;
+            return (
+              <li key={chapter.name} data-found={found}>
+                {found ? chapter.fragment : 'Mảnh thư chưa tìm thấy'}
+              </li>
+            );
+          })}
+        </ol>
+        {earned === CHAPTERS.length && (
+          <p>
+            Ngoại không mất cuốn sổ. Ngoại chỉ muốn bạn mang về những câu chuyện
+            của cả xóm.
+          </p>
+        )}
+      </details>
     </section>
   );
 }

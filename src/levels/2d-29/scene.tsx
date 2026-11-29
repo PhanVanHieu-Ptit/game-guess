@@ -39,11 +39,11 @@ function Cup({
           stroke="#126b5e"
         />
       )}
-      <path d="M-22-50v88q0 10 10 10h24q10 0 10-10v-88z" fill="#fffdf3" />
+      <path d="M-22-50v88q0 10 10 10h24q10 0 10-10v-88z" fill="#fffaf0" />
       {full && (
         <path
           d="M-20-42h40v80q0 8-10 8h-20q-10 0-10-8z"
-          fill="#59b9d5"
+          fill="#6c9e96"
           stroke="none"
         />
       )}
@@ -55,7 +55,7 @@ function Cup({
         textAnchor="middle"
         fontSize={25}
         fontWeight={800}
-        fill="#231f3f"
+        fill="#344d3d"
         stroke="none"
       >
         {cup}
@@ -148,7 +148,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
         height={265}
         reaction={reaction}
       >
-        <path d="M0 0h360v265H0z" fill="#dff4f3" stroke="none" />
+        <path d="M0 0h360v265H0z" fill="#dce6d5" stroke="none" />
         <path d="M0 190h360v75H0z" fill="#ffe1b2" stroke="none" />
         <path d="M8 238h344" stroke="#b47b3c" strokeWidth={5} />
         <g data-testid="cup-row" data-water={water.map(Number).join('')}>

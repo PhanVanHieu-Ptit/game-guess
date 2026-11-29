@@ -2,6 +2,7 @@
 
 import { useRef, useState } from 'react';
 import { TetDialogue } from '@/engine/stage2d/tet-dialogue';
+import { CourtyardArt } from '@/engine/stage2d/courtyard-art';
 import tet from '@/engine/stage2d/tet.module.css';
 import type { SceneProps } from '@/engine/scene';
 import { useDrag } from '@/engine/input/use-drag';
@@ -33,21 +34,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
         reaction={reaction}
         height={336}
       >
-        <path d="M0 210h360v150H0z" fill="#e3f4d5" stroke="none" />
-        <path d="M24 32q156 35 312 0" fill="none" />
-        {[55, 180, 305].map((x) => (
-          <g key={x}>
-            <rect
-              x={x - 13}
-              y={39}
-              width={26}
-              height={29}
-              rx={8}
-              fill="#ef6b68"
-            />
-            <path d={`M${x} 68v10`} />
-          </g>
-        ))}
+        <CourtyardArt />
         {[46, 120, 194, 268].map((x, index) => (
           <ArtButton
             key={x}
@@ -67,7 +54,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
               <Kid
                 x={x}
                 y={110 + index * 4}
-                shirt={['#59b9d5', '#ffbd59', '#b694df', '#73c892'][index]}
+                shirt={['#648c7a', '#dfb956', '#b5877b', '#809d5f'][index]}
               />
             </g>
           </ArtButton>
@@ -83,8 +70,9 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
             width={120}
             height={124}
             rx={18}
-            fill="#fff8df"
-            strokeDasharray="7 8"
+            fill="#e8d4ab"
+            stroke={envelope.selected ? '#53794f' : '#ba956d'}
+            strokeDasharray={envelope.selected ? '7 8' : undefined}
           />
         </g>
         {envelope.placed ? (
@@ -96,10 +84,10 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
             height={90}
             onPress={onSolved}
           >
-            <Kid x={262} y={241} shirt="#ef6b68" small />
+            <Kid x={262} y={241} shirt="#d16a48" small />
           </ArtButton>
         ) : (
-          <Kid x={262} y={241} shirt="#ef6b68" small />
+          <Kid x={262} y={241} shirt="#d16a48" small />
         )}
         <g
           {...envelope.dragProps}
@@ -113,16 +101,37 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
             width={100}
             height={124}
             rx={12}
-            fill="#ef6b68"
-            stroke={envelope.selected ? '#126b5e' : '#231f3f'}
-            strokeWidth={envelope.selected ? 6 : 3.5}
+            fill="#c85f3d"
+            stroke={envelope.selected ? '#266b50' : '#92482f'}
+            strokeWidth={envelope.selected ? 4 : 2}
           />
-          <path d="M-48-48L0-12l48-36" fill="#f3917d" />
-          <circle cy={16} r={23} fill="#ffda72" />
-          <path d="M-9 16h18m-9-9v18" stroke="#c62f3b" />
+          <rect
+            x={-43}
+            y={-55}
+            width={86}
+            height={110}
+            rx={7}
+            fill="none"
+            stroke="#e4a962"
+            strokeWidth={1}
+          />
+          <path
+            d="M-48-48L0-12l48-36"
+            fill="#dd7950"
+            stroke="#a45335"
+            strokeWidth={2}
+          />
+          <circle
+            cy={16}
+            r={23}
+            fill="#e9bd63"
+            stroke="#f5dba0"
+            strokeWidth={2}
+          />
+          <path d="M-9 16h18m-9-9v18" stroke="#a44f32" />
         </g>
         {!envelope.placed && (
-          <g stroke="#231f3f" fill="#ffd0a1">
+          <g stroke="#344d3d" fill="#ffd0a1">
             <ellipse cx={251} cy={326} rx={7} ry={4} />
             <ellipse cx={273} cy={326} rx={7} ry={4} />
           </g>
@@ -138,12 +147,12 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
         }
       >
         {envelope.placed
-          ? 'Ú òa! Nãy giờ cả nhà quên con!'
+          ? 'Suỵt! Con thấy người cầm sổ ra bờ ao. Chạm con rồi con kể!'
           : envelope.selected
             ? 'Chọn bao rồi, chạm chỗ trống bên trái để dời nhé.'
             : child !== null
               ? 'Con cũng nhỏ… nhưng hình như còn thiếu một đứa!'
-              : 'Đếm bốn đứa mà nghe năm tiếng cười. Thử dời đồ vật xem!'}
+              : 'Bốn đứa ở đây mà nghe năm tiếng cười… Đứa thứ năm đang giữ bí mật đấy!'}
       </TetDialogue>
     </div>
   );

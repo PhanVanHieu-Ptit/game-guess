@@ -98,7 +98,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
         height={448}
         reaction={reaction}
       >
-        <path d="M0 0h360v448H0z" fill="#dff4f3" stroke="none" />
+        <path d="M0 0h360v448H0z" fill="#dce6d5" stroke="none" />
         <path d="M0 306h360v142H0z" fill="#ffe1b2" stroke="none" />
         <text
           x={180}
@@ -106,7 +106,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
           textAnchor="middle"
           fontSize={18}
           fontWeight={800}
-          fill="#231f3f"
+          fill="#344d3d"
           stroke="none"
         >
           Hai cốc có cùng kích thước
@@ -141,7 +141,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
               textAnchor="middle"
               fontSize={18}
               fontWeight={800}
-              fill="#231f3f"
+              fill="#344d3d"
               stroke="none"
             >
               {label}
@@ -162,7 +162,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
               y={water}
               width={100}
               height={300 - water}
-              fill="#59b9d5"
+              fill="#6c9e96"
               stroke="none"
               clipPath={`url(#glass-${id})`}
             />
@@ -188,14 +188,14 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
             selected ? drags[selected].targetProps.onClick() : wrong('tray')
           }
         >
-          <rect x={20} y={337} width={320} height={89} rx={16} fill="#fff1d0" />
+          <rect x={20} y={337} width={320} height={89} rx={16} fill="#f1dfb7" />
           <path d="M28 419h304" stroke="#c48a3b" />
           <text
             x={180}
             y={411}
             textAnchor="middle"
             fontSize={17}
-            fill="#231f3f"
+            fill="#344d3d"
             stroke="none"
           >
             KHAY ĐÁ

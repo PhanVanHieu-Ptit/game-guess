@@ -7,8 +7,8 @@
   margin: 0 auto var(--sp-4);
   border: 3px solid var(--c-ink);
   border-radius: 50%;
-  background: var(--c-primary);
-  color: var(--c-ink);
+  background: #e2ecda;
+  color: var(--c-teal);
   box-shadow: 0 4px 0 var(--c-ink);
   animation: pop 220ms ease-out;
 }
@@ -61,7 +61,7 @@
 
 .card {
   padding: var(--sp-3) var(--sp-4);
-  border: 2px solid var(--c-ink);
+  border: 1px solid #cbd2bd;
   border-radius: var(--radius-md);
   background: var(--c-surface);
   margin-bottom: var(--sp-3);
@@ -85,7 +85,7 @@
 
 .stat {
   padding: var(--sp-3);
-  border: 2px solid var(--c-ink);
+  border: 1px solid #cbd2bd;
   border-radius: var(--radius-md);
   background: var(--c-surface);
   text-align: center;
@@ -122,9 +122,9 @@
   gap: 10px;
   margin: 14px 0;
   padding: 14px;
-  border: 2px solid var(--c-ink);
+  border: 1px solid #cbd2bd;
   border-radius: 16px;
-  background: #eee2ff;
+  background: #e8eddc;
   font-size: 1rem;
 }
 
@@ -133,7 +133,7 @@
   gap: 8px;
   margin: 12px 0;
   padding: 16px;
-  border: 2px solid var(--c-ink);
+  border: 1px solid #cbd2bd;
   border-radius: 18px;
   background: #ffe4d4;
   text-align: center;
@@ -154,9 +154,9 @@
   gap: 6px;
   padding: 16px;
   margin-bottom: 14px;
-  border: 2px solid var(--c-ink);
+  border: 1px solid #cbd2bd;
   border-radius: 16px;
-  background: #231f3f;
+  background: #294b40;
   color: white;
   text-align: center;
   font-size: 1rem;
@@ -210,4 +210,29 @@
   .actions {
     gap: var(--sp-2);
   }
+}
+
+.fragment {
+  margin: 0 0 18px;
+  padding: 20px;
+  background: #f6edda;
+  border: 1px dashed #c2a876;
+  border-radius: 14px;
+}
+.fragment blockquote {
+  margin: 10px 0 0;
+  font-family: Georgia, serif;
+  font-size: 22px;
+  font-style: italic;
+  line-height: 1.55;
+}
+.epilogue {
+  margin: 16px 0;
+  display: grid;
+  gap: 14px;
+  font-size: 16px;
+  line-height: 1.65;
+}
+.epilogue > strong {
+  font-size: 24px;
 }

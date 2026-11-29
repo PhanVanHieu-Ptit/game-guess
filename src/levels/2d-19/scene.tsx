@@ -33,7 +33,7 @@ function Match({
   return (
     <g>
       <path d={`M${x1} ${y1}L${x2} ${y2}`} stroke="#c48a3b" strokeWidth={7} />
-      <circle cx={x1} cy={y1} r={4} fill="#ef6b68" stroke="none" />
+      <circle cx={x1} cy={y1} r={4} fill="#d16a48" stroke="none" />
     </g>
   );
 }
@@ -157,11 +157,11 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
           </g>
         )}
         <g transform="translate(140 242)">
-          <rect width={80} height={38} rx={8} fill="#59b9d5" />
+          <rect width={80} height={38} rx={8} fill="#6c9e96" />
           <path
             d="M158 253l12 14m-12 0l12-14"
             transform="translate(-140 -242)"
-            stroke="#fff1d0"
+            stroke="#f1dfb7"
           />
         </g>
       </PuzzleArt>

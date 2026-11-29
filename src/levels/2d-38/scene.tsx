@@ -54,7 +54,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
         height={280}
         reaction={reaction}
       >
-        <path d="M0 0h360v280H0z" fill="#dff4f3" stroke="none" />
+        <path d="M0 0h360v280H0z" fill="#dce6d5" stroke="none" />
         <path d="M0 246h360v34H0z" fill="#ffe1b2" stroke="none" />
         <path d="M11 258h338" stroke="#b47b3c" strokeWidth={7} />
         {[
@@ -94,14 +94,14 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
                 stroke={jug.color}
                 strokeWidth={15}
               />
-              <path d={body} fill="#fffdf3" />
+              <path d={body} fill="#fffaf0" />
               <g clipPath={`url(#${id}-${jug.key})`}>
                 <rect
                   x={jug.x}
                   y={jug.y + jug.h - waterHeight}
                   width={jug.w}
                   height={waterHeight}
-                  fill="#59b9d5"
+                  fill="#6c9e96"
                   stroke="none"
                 />
               </g>
@@ -123,7 +123,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
                   x={jug.x + jug.w / 2}
                   y={jug.y - 17}
                   textAnchor="middle"
-                  fill="#231f3f"
+                  fill="#344d3d"
                   stroke="none"
                   fontSize={24}
                   fontWeight={700}

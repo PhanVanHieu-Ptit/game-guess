@@ -34,10 +34,10 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
         label="Bé bên vạch qua đường và đèn giao thông"
         reaction={reaction}
       >
-        <path d="M0 0h360v360H0z" fill="#dff4f3" stroke="none" />
-        <path d="M0 130h360v135H0z" fill="#9eacc4" stroke="none" />
+        <path d="M0 0h360v360H0z" fill="#dce6d5" stroke="none" />
+        <path d="M0 130h360v135H0z" fill="#87968e" stroke="none" />
         <path d="M0 130h360M0 265h360" fill="none" />
-        <path d="M115 198h245" stroke="#fff1d0" strokeDasharray="24 19" />
+        <path d="M115 198h245" stroke="#f1dfb7" strokeDasharray="24 19" />
         {[139, 166, 193, 220, 247].map((y) => (
           <rect
             key={y}
@@ -70,20 +70,20 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
           }}
         >
           <path d="M306 91v35" strokeWidth={8} />
-          <rect x={284} y={17} width={44} height={80} rx={14} fill="#53415b" />
+          <rect x={284} y={17} width={44} height={80} rx={14} fill="#4c6655" />
           <circle
             cx={306}
             cy={39}
             r={13}
-            fill={red ? '#ef6b68' : '#77667b'}
-            stroke={red ? '#fff1d0' : '#231f3f'}
+            fill={red ? '#d16a48' : '#77667b'}
+            stroke={red ? '#f1dfb7' : '#344d3d'}
           />
           <circle
             cx={306}
             cy={75}
             r={13}
-            fill={red ? '#77667b' : '#73c892'}
-            stroke={red ? '#231f3f' : '#fff1d0'}
+            fill={red ? '#77667b' : '#7e9c68'}
+            stroke={red ? '#344d3d' : '#f1dfb7'}
           />
         </ArtButton>
         <g data-traffic={red ? 'stopped' : 'moving'}>
@@ -96,10 +96,10 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
             onPress={() => attempt('car')}
           >
             <g className={`${motion.cars} ${red ? motion.stopped : ''}`}>
-              <path d="M119 171l19-23h45l15 18h15v19h-94z" fill="#ffcf63" />
+              <path d="M119 171l19-23h45l15 18h15v19h-94z" fill="#dfb657" />
               <path d="M143 153h34l10 14h-54z" fill="#e3f4f2" />
-              <circle cx={139} cy={186} r={9} fill="#53415b" />
-              <circle cx={194} cy={186} r={9} fill="#53415b" />
+              <circle cx={139} cy={186} r={9} fill="#4c6655" />
+              <circle cx={194} cy={186} r={9} fill="#4c6655" />
             </g>
           </ArtButton>
           <ArtButton
@@ -117,11 +117,11 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
                 width={57}
                 height={38}
                 rx={7}
-                fill="#b694df"
+                fill="#a38aab"
               />
-              <path d="M293 221h24l14 15v10h-38z" fill="#ef6b68" />
-              <circle cx={252} cy={249} r={9} fill="#53415b" />
-              <circle cx={315} cy={249} r={9} fill="#53415b" />
+              <path d="M293 221h24l14 15v10h-38z" fill="#d16a48" />
+              <circle cx={252} cy={249} r={9} fill="#4c6655" />
+              <circle cx={315} cy={249} r={9} fill="#4c6655" />
             </g>
           </ArtButton>
         </g>
@@ -148,7 +148,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
               } else attempt('child');
             }}
           >
-            <Kid x={57} y={278} shirt="#ef6b68" />
+            <Kid x={57} y={278} shirt="#d16a48" />
           </ArtButton>
         </g>
       </PuzzleArt>

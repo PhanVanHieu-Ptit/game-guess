@@ -1,4 +1,5 @@
 import { test, expect } from './fixtures';
+import { CHAPTERS } from '@/domain/progress/journey';
 import { openCampaignLevel } from './helpers/campaign';
 import { expectLayoutOk } from './helpers/layout';
 import { solution as level01 } from './solutions/2d-01';
@@ -16,6 +17,13 @@ test('chơi trọn chặng, sưu tập dấu, chơi tiếp và tải lại vẫn
   await expect(page.getByLabel('Bộ sưu tập dấu hành trình')).toContainText(
     '0/7 dấu',
   );
+  await page.getByText('Đọc thư của ngoại · 0/7 mảnh', { exact: true }).tap();
+  await expect(
+    page.getByText(CHAPTERS[0].fragment, { exact: true }),
+  ).toHaveCount(0);
+  await expect(
+    page.getByText('Mảnh thư chưa tìm thấy', { exact: true }),
+  ).toHaveCount(7);
   await page.getByRole('link', { name: 'Chơi', exact: true }).tap();
   for (const level of [level01, level02, level03, level04, level05, level06]) {
     await level.solve(page);
@@ -28,6 +36,12 @@ test('chơi trọn chặng, sưu tập dấu, chơi tiếp và tải lại vẫn
     }
   }
   await expect(page.getByTestId('earned-stamp')).toContainText('Mầm lắt léo');
+  await expect(page.getByLabel('Mảnh thư của ngoại')).toContainText(
+    CHAPTERS[0].fragment,
+  );
+  await expect(page.getByLabel('Mảnh thư của ngoại')).not.toContainText(
+    CHAPTERS[1].fragment,
+  );
   await expectLayoutOk(page, 'hoàn tất chặng');
   await page
     .getByRole('dialog')
@@ -38,6 +52,16 @@ test('chơi trọn chặng, sưu tập dấu, chơi tiếp và tải lại vẫn
   );
   await page.reload();
   await expect(page.getByLabel('Mầm lắt léo: đã sưu tập')).toBeVisible();
+  await page.getByText('Đọc thư của ngoại · 1/7 mảnh', { exact: true }).tap();
+  await expect(
+    page.getByText(CHAPTERS[0].fragment, { exact: true }),
+  ).toBeVisible();
+  await expect(
+    page.getByText(CHAPTERS[1].fragment, { exact: true }),
+  ).toHaveCount(0);
+  await expect(
+    page.getByText('Mảnh thư chưa tìm thấy', { exact: true }),
+  ).toHaveCount(6);
   await expectLayoutOk(page, 'hộ chiếu sau tải lại');
 });
 

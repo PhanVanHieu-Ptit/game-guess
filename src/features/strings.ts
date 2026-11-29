@@ -4,7 +4,7 @@
 
 export const strings = {
   appName: 'Lắt Léo',
-  tagline: '42 màn đố mẹo · 7 cấp chinh phục. Bạn sẽ lên tới danh hiệu nào?',
+  tagline: '42 câu đố, 7 mảnh thư và một bí mật cả xóm cùng giữ.',
 
   home: {
     play: 'Chơi',

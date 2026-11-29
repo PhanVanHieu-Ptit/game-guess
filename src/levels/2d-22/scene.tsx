@@ -36,10 +36,10 @@ export default function Scene({ onSolved, onWrong }: SceneProps) {
         height={400}
         reaction={reaction}
       >
-        <path d="M0 0h360v400H0z" fill="#dff4f3" stroke="none" />
+        <path d="M0 0h360v400H0z" fill="#dce6d5" stroke="none" />
         <path
           d="M0 157q100-29 180 0 100-26 180 0v243H0z"
-          fill="#e3f4d5"
+          fill="#b8c795"
           stroke="none"
         />
         <path
@@ -106,7 +106,7 @@ export default function Scene({ onSolved, onWrong }: SceneProps) {
           height={88}
           onPress={() => wrong('kid')}
         >
-          <Kid x={180} y={189} shirt="#59b9d5" />
+          <Kid x={180} y={189} shirt="#6c9e96" />
         </ArtButton>
         <path d="M39 379h77m146 0h66" stroke="#69b88d" fill="none" />
       </PuzzleArt>

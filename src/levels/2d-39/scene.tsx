@@ -50,7 +50,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
         height={312}
         reaction={reaction}
       >
-        <path d="M0 0h360v312H0z" fill="#dff4f3" stroke="none" />
+        <path d="M0 0h360v312H0z" fill="#dce6d5" stroke="none" />
         <path d="M12 298h336" stroke="#b47b3c" strokeWidth={8} />
         {cards.map((card, index) => {
           const x = index % 2 ? 193 : 25,
@@ -81,8 +81,8 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
                 width={142}
                 height={118}
                 rx={18}
-                fill={active ? '#e3f4d5' : '#fffdf3'}
-                stroke={active ? '#30764e' : '#231f3f'}
+                fill={active ? '#b8c795' : '#fffaf0'}
+                stroke={active ? '#30764e' : '#344d3d'}
                 strokeWidth={active ? 5 : 3.5}
               />
               <text
@@ -91,7 +91,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
                 textAnchor="middle"
                 fontSize={52}
                 fontWeight={800}
-                fill="#231f3f"
+                fill="#344d3d"
                 stroke="none"
               >
                 {card}
@@ -108,7 +108,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
                   <path
                     d={`M${x + 112} ${y + 23}l5 5 9-10`}
                     fill="none"
-                    stroke="#fffdf3"
+                    stroke="#fffaf0"
                     strokeWidth={3}
                   />
                 </g>

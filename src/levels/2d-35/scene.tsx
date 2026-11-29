@@ -39,7 +39,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
         height={260}
         reaction={reaction}
       >
-        <path d="M0 0h360v260H0z" fill="#dff4f3" stroke="none" />
+        <path d="M0 0h360v260H0z" fill="#dce6d5" stroke="none" />
         <circle cx={305} cy={37} r={22} fill="#ffd66e" />
         <path
           d="M0 119q80-40 170 0t190 0v141H0z"
@@ -50,14 +50,14 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
         <path
           d="M10 207q150-30 340-7"
           fill="none"
-          stroke="#fffdf3"
+          stroke="#fffaf0"
           strokeDasharray="18 17"
           strokeWidth={5}
         />
-        <path d="M43 109V34l46 17-46 17m255 82V80l41 16-41 16" fill="#ef6b68" />
+        <path d="M43 109V34l46 17-46 17m255 82V80l41 16-41 16" fill="#d16a48" />
         {[
           { x: 94, y: 102, shirt: '#f3a3bd' },
-          { x: 179, y: 110, shirt: '#59b9d5' },
+          { x: 179, y: 110, shirt: '#6c9e96' },
           { x: 263, y: 115, shirt: '#ffd66e' },
         ].map(({ x, y, shirt }, index) => (
           <ArtButton
@@ -81,7 +81,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
                 textAnchor="middle"
                 fontSize={18}
                 fontWeight={800}
-                fill="#231f3f"
+                fill="#344d3d"
                 stroke="none"
               >
                 {index === 2 ? 'BÉ' : index === 0 ? 'DẪN ĐẦU' : 'THỨ HAI'}

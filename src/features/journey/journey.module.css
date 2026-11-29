@@ -1,7 +1,7 @@
 .card,
 .compact,
 .collection {
-  border: 2px solid var(--c-ink);
+  border: 1px solid #c9d3bf;
   border-radius: 18px;
   padding: 14px;
 }
@@ -76,6 +76,7 @@
   font-weight: 600;
 }
 .stamps {
+  max-width: 480px;
   display: flex;
   gap: 7px;
   margin-top: 12px;
@@ -99,9 +100,9 @@
 
 .scoreboard {
   padding: 16px;
-  border: 2px solid #231f3f;
+  border: 1px solid #294b40;
   border-radius: 18px;
-  background: #231f3f;
+  background: #294b40;
   color: #fff;
 }
 .scoreboard .eyebrow {
@@ -168,9 +169,9 @@
   justify-content: space-between;
   align-items: center;
   gap: 6px;
-  border: 2px solid var(--c-ink);
+  border: 1px solid #c9d3bf;
   border-radius: 12px;
-  background: #eee2ff;
+  background: #e8eddc;
   padding: 2px 8px;
 }
 .stakes[data-checkpoint='true'] {
@@ -186,4 +187,39 @@
   flex-shrink: 0;
   padding: 6px;
   font-size: 1rem;
+}
+
+.letter {
+  margin-top: 12px;
+  padding-top: 4px;
+  border-top: 1px solid var(--c-line);
+  font-size: 16px;
+}
+.letter summary {
+  min-height: 48px;
+  align-content: center;
+  cursor: pointer;
+  font-weight: 700;
+}
+.letter ol {
+  list-style: none;
+  padding: 8px 16px 16px;
+  margin: 0;
+  background: #f8f3e5;
+  border-radius: 12px;
+}
+.letter li {
+  padding: 8px 0;
+  line-height: 1.7;
+  color: var(--c-muted);
+  border-bottom: 1px dashed var(--c-line);
+}
+.letter li[data-found='true'] {
+  color: var(--c-ink);
+  font-family: Georgia, serif;
+  font-style: italic;
+}
+.letter > p {
+  margin: 14px 0;
+  line-height: 1.65;
 }

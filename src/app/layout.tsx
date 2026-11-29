@@ -7,14 +7,14 @@ import '@/styles/globals.css';
 export const metadata: Metadata = {
   title: { default: 'Lắt Léo', template: '%s · Lắt Léo' },
   description:
-    'Game đố mẹo hack não kiểu Việt. Mở link là chơi, không cần đăng nhập.',
+    'Đi tìm bí mật của ngoại qua 42 câu đố tương tác, 7 chương và những câu chuyện trong xóm nhỏ.',
   // Chưa có biểu tượng thương hiệu (phong cách hình ảnh do LL-023 chốt). Icon rỗng khiến trình duyệt
   // không gọi /favicon.ico (404 ghi lỗi vào console); thay bằng src/app/icon.* khi có thiết kế.
   icons: { icon: 'data:,' },
 };
 
 export const viewport: Viewport = {
-  themeColor: '#fff6e5',
+  themeColor: '#f6f3e9',
   // Cho phép nội dung tràn xuống vùng an toàn của iPhone; mã CSS tự chừa chỗ bằng env(safe-area-inset-*).
   viewportFit: 'cover',
 };

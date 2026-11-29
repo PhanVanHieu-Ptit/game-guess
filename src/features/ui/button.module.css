@@ -6,7 +6,7 @@
   gap: var(--sp-2);
   min-height: var(--touch);
   min-width: var(--touch);
-  border: 2px solid var(--c-ink);
+  border: 1px solid #bdc8b8;
   border-radius: var(--radius-md);
   background: var(--c-surface);
   color: var(--c-ink);
@@ -17,7 +17,7 @@
   text-decoration: none;
   cursor: pointer;
   /* Hình khối phẳng: bóng đặc dưới đáy, nhấn thì lún xuống. */
-  box-shadow: 0 3px 0 var(--c-ink);
+  box-shadow: 0 3px 0 #c7d0c1;
   transition:
     transform 80ms ease-out,
     box-shadow 80ms ease-out;
@@ -38,6 +38,8 @@
 }
 
 .primary {
+  border-color: var(--c-primary);
+  box-shadow: 0 3px 0 #16462f;
   background: var(--c-primary);
   color: var(--c-on-primary);
 }

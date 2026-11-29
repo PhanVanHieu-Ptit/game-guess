@@ -72,7 +72,7 @@ export function LevelShell({ level }: { level: Level }) {
           ordinal={meta.ordinal}
           total={LEVEL_METAS.length}
           onRestart={restart}
-          chapter={`Cấp ${chapterIndex(meta.ordinal) + 1} · ${CHAPTERS[chapterIndex(meta.ordinal)].rank}`}
+          chapter={`Chương ${chapterIndex(meta.ordinal) + 1} · ${CHAPTERS[chapterIndex(meta.ordinal)].rank}`}
         />
         <StorageNotice />
         <ChallengeStakes ordinal={meta.ordinal} hints={snapshot.hintTier} />
@@ -85,6 +85,7 @@ export function LevelShell({ level }: { level: Level }) {
 
         <div className={styles.stage} data-testid="play-stage">
           <FeedbackToast feedback={snapshot.feedback} />
+
           <div className={styles.sceneFrame}>
             <SceneBoundary
               onRetry={() => {
@@ -114,11 +115,10 @@ export function LevelShell({ level }: { level: Level }) {
               </Suspense>
             </SceneBoundary>
           </div>
-          {meta.ordinal > 6 && (
-            <p className={styles.sceneIntro}>
-              <span aria-hidden="true">✦</span> {flavorOf(meta.id)?.[0]}
-            </p>
-          )}
+          <details className={styles.storyNote}>
+            <summary data-touch-target>Lời nhắn trong cuốn sổ</summary>
+            <p>{flavorOf(meta.id)?.[0]}</p>
+          </details>
         </div>
 
         <BottomBar

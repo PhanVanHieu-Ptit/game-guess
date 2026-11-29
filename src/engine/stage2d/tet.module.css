@@ -1,16 +1,22 @@
 .dialogue {
   margin: 0;
   padding: 12px 14px;
-  border: 2px solid var(--c-ink);
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  border: 1px solid #d9d5bb;
   border-radius: 4px 18px 18px;
-  background: #fffdf3;
+  background: #f7f2e4;
   color: var(--c-ink);
   font-size: 1rem;
   line-height: 1.45;
 }
 
 .dialogue strong {
-  color: #a22e3a;
+  display: block;
+  margin-bottom: 3px;
+  color: var(--c-teal);
+  font-size: 16px;
 }
 
 .optional {
@@ -102,4 +108,18 @@
   .sun {
     animation: none;
   }
+}
+
+.portrait {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 36px;
+  height: 40px;
+  border-radius: 45% 45% 35% 35%;
+  background: #dbe4cd;
+  color: #466147;
+  font-family: Georgia, serif;
+  font-size: 20px;
+  font-weight: 800;
 }

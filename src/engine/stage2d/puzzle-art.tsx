@@ -51,8 +51,8 @@ export function PuzzleDrawing({
       data-testid="puzzle-art"
       data-reaction={reaction}
       className={reaction > 0 ? styles.wiggle : undefined}
-      stroke="#231f3f"
-      strokeWidth={3.5}
+      stroke="#344d3d"
+      strokeWidth={2.2}
       strokeLinecap="round"
       strokeLinejoin="round"
     >
@@ -107,11 +107,11 @@ export function ArtButton({
   );
 }
 
-/** Nhân vật tự vẽ: đầu tròn, áo màu, chân ngắn. Tọa độ gốc ở đỉnh đầu. */
+/** Nhân vật mặc áo Tết, có khối sáng tối và biểu cảm. Tọa độ gốc ở đỉnh đầu. */
 export function Kid({
   x,
   y,
-  shirt = '#59b9d5',
+  shirt = '#6c9e96',
   small = false,
 }: {
   x: number;
@@ -120,13 +120,66 @@ export function Kid({
   small?: boolean;
 }) {
   return (
-    <g transform={`translate(${x} ${y}) scale(${small ? 0.72 : 1})`}>
-      <path d="M-11 58v15m22-15v15" fill="none" />
-      <path d="M-17 29q17-9 34 0l5 31h-44z" fill={shirt} />
-      <path d="M-18 34l-8 16m44-16l8 16" fill="none" />
-      <circle cy={13} r={18} fill="#ffd0a1" />
-      <path d="M-17 8q0-23 28-10l7 9-16-4-9 5" fill="#53415b" />
-      <path d="M-6 13v1m12-1v1m-10 8q4 4 8 0" fill="none" strokeWidth={2.5} />
+    <g
+      transform={`translate(${x} ${y}) scale(${small ? 0.72 : 1})`}
+      stroke="#344d3d"
+      strokeWidth={1.5}
+    >
+      <ellipse
+        cy={77}
+        rx={22}
+        ry={4}
+        fill="#795c3c"
+        opacity={0.15}
+        stroke="none"
+      />
+      <path d="M-13 54v17h9l4-17m3 0 2 17h9V54" fill="#f1b98d" />
+      <path
+        d="M-14 68q10-2 11 8h-17q0-7 6-8m20 0q12-2 14 8H4z"
+        fill="#425547"
+      />
+      <path d="m-17 31-9 15 5 5 13-14m25-6 9 15-5 5L8 37" fill={shirt} />
+      <circle cx={-24} cy={49} r={4} fill="#f2c496" />
+      <circle cx={24} cy={49} r={4} fill="#f2c496" />
+      <path d="M-13 27q13-5 26 0l5 32H-18z" fill={shirt} />
+      <path
+        d="M7 28q-3 19 6 30H5q-5-18 2-30"
+        fill="#243f36"
+        opacity={0.12}
+        stroke="none"
+      />
+      <path
+        d="m-5 26 5 8 6-8m-6 8v23"
+        fill="#f9e9b9"
+        stroke="#f9e9b9"
+        strokeWidth={1}
+      />
+      <g fill="#f5d48a" stroke="none">
+        <circle cx={6} cy={40} r={1.5} />
+        <circle cx={6} cy={48} r={1.5} />
+      </g>
+      <ellipse cx={-18} cy={14} rx={4} ry={5} fill="#eab38c" />
+      <ellipse cx={18} cy={14} rx={4} ry={5} fill="#eab38c" />
+      <path d="M-18 8q0-22 18-22T18 8v8q-1 17-18 17t-18-17z" fill="#f4c69a" />
+      <path
+        d="M-17 3q-3-19 20-17 20 2 16 23L9 2 2-2l-5 9-5-5-9 10z"
+        fill="#344d3d"
+      />
+      {x % 3 === 0 && (
+        <path
+          d="M-13-8q-19-16-22 1l15 10m31-11q19-16 22 1L20 3"
+          fill="#344d3d"
+        />
+      )}
+      <path
+        d="M-7 12v3m14-3v3"
+        fill="none"
+        strokeWidth={2.4}
+        strokeLinecap="round"
+      />
+      <ellipse cx={-11} cy={21} rx={4} ry={2.5} fill="#df9c7f" stroke="none" />
+      <ellipse cx={11} cy={21} rx={4} ry={2.5} fill="#df9c7f" stroke="none" />
+      <path d="M-4 23q4 5 8 0" fill="none" strokeLinecap="round" />
     </g>
   );
 }

@@ -98,7 +98,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
               />
               <path
                 d={`M${cx} ${cy - 11}q4-7 8-3t-4 7`}
-                fill="#73c892"
+                fill="#7e9c68"
                 stroke="#439c63"
                 strokeWidth={1.5}
               />
@@ -134,7 +134,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
               />
               <path
                 d={`M${cx} ${cy - 32}q10-14 18-6t-10 14`}
-                fill="#73c892"
+                fill="#7e9c68"
                 stroke="#439c63"
                 strokeWidth={2}
               />
@@ -162,7 +162,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
           <circle cx={257} cy={97} r={6} fill="#ffda72" stroke="none" />
           <path
             d="M265 77q8-12 16-5t-8 12"
-            fill="#73c892"
+            fill="#7e9c68"
             stroke="#439c63"
             strokeWidth={2}
           />
@@ -191,13 +191,13 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
             cy={0}
             r={28}
             fill="#ff8826"
-            stroke={orange.selected ? '#126b5e' : '#231f3f'}
+            stroke={orange.selected ? '#126b5e' : '#344d3d'}
             strokeWidth={orange.selected ? 5 : 3.5}
           />
           <circle cx={-8} cy={-8} r={6} fill="#ffda72" stroke="none" />
           <path
             d="M0-28q8-12 16-5t-8 12"
-            fill="#73c892"
+            fill="#7e9c68"
             stroke="#439c63"
             strokeWidth={2}
           />
@@ -209,7 +209,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
               fontSize={18}
               fontWeight={800}
               fill="#ffffff"
-              stroke="#231f3f"
+              stroke="#344d3d"
               strokeWidth={1}
             >
               Khít!

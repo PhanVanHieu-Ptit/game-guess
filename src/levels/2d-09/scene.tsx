@@ -46,7 +46,7 @@ export default function Scene({ onSolved, onWrong }: SceneProps) {
           height={380}
           rx={12}
           fill="#fffdf8"
-          stroke="#231f3f"
+          stroke="#344d3d"
           strokeWidth={3}
         />
 
@@ -57,7 +57,7 @@ export default function Scene({ onSolved, onWrong }: SceneProps) {
           textAnchor="middle"
           fontSize={15}
           fontWeight={900}
-          fill="#ef6b68"
+          fill="#d16a48"
           stroke="none"
           letterSpacing="1"
         >
@@ -78,7 +78,7 @@ export default function Scene({ onSolved, onWrong }: SceneProps) {
           y={66}
           fontSize={12}
           fontWeight={700}
-          fill="#231f3f"
+          fill="#344d3d"
           stroke="none"
         >
           1. Ghi họ và tên của bạn:
@@ -119,7 +119,7 @@ export default function Scene({ onSolved, onWrong }: SceneProps) {
           y={154}
           fontSize={12}
           fontWeight={700}
-          fill="#231f3f"
+          fill="#344d3d"
           stroke="none"
         >
           2. Tính nhẩm: 24 × 17 =
@@ -155,7 +155,7 @@ export default function Scene({ onSolved, onWrong }: SceneProps) {
         </ArtButton>
 
         {/* Các câu 3, 4, 5, 6 in trên tờ đề */}
-        <g fontSize={11} fill="#53415b" stroke="none">
+        <g fontSize={11} fill="#4c6655" stroke="none">
           <text x={30} y={235}>
             3. Vẽ một ngôi sao năm cánh &nbsp; 4. Đếm từ 1 tới 20
           </text>
@@ -213,8 +213,8 @@ export default function Scene({ onSolved, onWrong }: SceneProps) {
             width={180}
             height={56}
             rx={14}
-            fill="#73c892"
-            stroke="#231f3f"
+            fill="#7e9c68"
+            stroke="#344d3d"
             strokeWidth={3}
           />
           <text
@@ -224,7 +224,7 @@ export default function Scene({ onSolved, onWrong }: SceneProps) {
             fontSize={16}
             fontWeight={900}
             fill="#ffffff"
-            stroke="#231f3f"
+            stroke="#344d3d"
             strokeWidth={1}
             letterSpacing="1"
           >

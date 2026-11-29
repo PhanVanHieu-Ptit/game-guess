@@ -29,9 +29,9 @@ function Passenger({ cargo }: { cargo: RiverCargo }) {
         <>
           <path d="M-24-4l-5-30 22 12m17 0 20-12-5 31" fill="#a5a7bc" />
           <path d="M-26-9q26-23 52 0l-5 25-21 14-21-14z" fill="#b8bbce" />
-          <path d="M-12 7q12-8 24 0l-12 17z" fill="#fffdf3" />
+          <path d="M-12 7q12-8 24 0l-12 17z" fill="#fffaf0" />
           <path d="M-10-3v2m20-2v2" strokeWidth={4} />
-          <ellipse cy={9} rx={6} ry={4} fill="#231f3f" />
+          <ellipse cy={9} rx={6} ry={4} fill="#344d3d" />
         </>
       ) : cargo === 'goat' ? (
         <>
@@ -45,8 +45,8 @@ function Passenger({ cargo }: { cargo: RiverCargo }) {
             d="M-17-8q-28-17-24-2l21 11m37-9q28-17 24-2L20 1"
             fill="#efb08a"
           />
-          <ellipse cy={3} rx={22} ry={28} fill="#fffdf3" />
-          <path d="M-9 26l9 11 9-11" fill="#fffdf3" />
+          <ellipse cy={3} rx={22} ry={28} fill="#fffaf0" />
+          <path d="M-9 26l9 11 9-11" fill="#fffaf0" />
           <path
             d="M-8-2v2m16-2v2m-13 16q5 4 10 0"
             fill="none"
@@ -106,10 +106,10 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
         height={450}
         reaction={reaction}
       >
-        <path d="M0 0h360v450H0z" fill="#59b9d5" stroke="none" />
+        <path d="M0 0h360v450H0z" fill="#6c9e96" stroke="none" />
         <path
           d="M0 0h103q35 100 0 195 35 100 0 255H0zm360 0H257q-35 100 0 195-35 100 0 255h103z"
-          fill="#e3f4d5"
+          fill="#b8c795"
           stroke="none"
         />
         {[50, 140, 230, 320].map((y) => (
@@ -126,7 +126,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
           y={27}
           textAnchor="middle"
           fontSize={18}
-          fill="#231f3f"
+          fill="#344d3d"
           stroke="none"
         >
           Bờ trái
@@ -136,7 +136,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
           y={27}
           textAnchor="middle"
           fontSize={18}
-          fill="#231f3f"
+          fill="#344d3d"
           stroke="none"
         >
           Bờ phải
@@ -180,7 +180,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
                 y={y + 45}
                 textAnchor="middle"
                 fontSize={18}
-                fill="#231f3f"
+                fill="#344d3d"
                 stroke="none"
               >
                 {NAMES[cargo]}
@@ -196,12 +196,12 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
           height={100}
           onPress={cross}
         >
-          <Kid x={boatX} y={345} shirt="#ef6b68" />
+          <Kid x={boatX} y={345} shirt="#d16a48" />
           <path d={`M${boatX - 24} 343q24-29 48 0z`} fill="#ffd66e" />
           <path d={`M${boatX - 53} 405h106l-20 30h-66z`} fill="#b47b3c" />
           <path
             d={`M${boatX + 25} 365l24 63`}
-            stroke="#fff1d0"
+            stroke="#f1dfb7"
             strokeWidth={7}
           />
         </ArtButton>

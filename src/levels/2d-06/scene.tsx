@@ -5,6 +5,7 @@ import type { SceneProps } from '@/engine/scene';
 import { usePromptWordTap } from '@/engine/prompt-words';
 import { useDrag } from '@/engine/input/use-drag';
 import { TetDialogue } from '@/engine/stage2d/tet-dialogue';
+import { PondArt } from '@/engine/stage2d/pond-art';
 import tet from '@/engine/stage2d/tet.module.css';
 import {
   ArtButton,
@@ -61,8 +62,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
         reaction={reaction}
       >
         {/* Nền trời và mặt ao */}
-        <path d="M0 0h360v360H0z" fill="#dff4f3" stroke="none" />
-        <path d="M0 110q180-25 360 0v250H0z" fill="#a7e3db" stroke="none" />
+        <PondArt />
 
         {/* Bờ ao cỏ xanh bên trái và góc trên */}
         <ArtButton
@@ -73,7 +73,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
           height={80}
           onPress={() => wrong('not_fish')}
         >
-          <path d="M-10 65q90-10 120 45t-40 40H-10z" fill="#73c892" />
+          <path d="M-10 65q90-10 120 45t-40 40H-10z" fill="#7e9c68" />
           <path
             d="M10 80q15-18 20 0m22-12q12-16 18 2"
             fill="none"
@@ -108,13 +108,13 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
           <path
             d="M160 60q15 45 10 95"
             fill="none"
-            stroke="#53415b"
+            stroke="#4c6655"
             strokeWidth={1.5}
             strokeDasharray="4 2"
           />
           {/* Phao câu tròn */}
-          <circle cx={170} cy={155} r={8} fill="#ef6b68" />
-          <path d="M162 155h16" stroke="#fff1d0" strokeWidth={3} />
+          <circle cx={170} cy={155} r={8} fill="#d16a48" />
+          <path d="M162 155h16" stroke="#f1dfb7" strokeWidth={3} />
         </ArtButton>
 
         {/* Gợn sóng nước và bong bóng */}
@@ -183,7 +183,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
             strokeWidth={2.5}
           />
           {/* Giọt sương trên lá sen */}
-          <circle cx={285} cy={165} r={5} fill="#dff4f3" />
+          <circle cx={285} cy={165} r={5} fill="#dce6d5" />
         </ArtButton>
 
         {/* Hoa sen hồng đang nở */}
@@ -236,17 +236,17 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
           <path
             d="M0 0q15-8 30 0t-30 0"
             fill="#e3f4f2"
-            stroke="#53415b"
+            stroke="#4c6655"
             strokeWidth={2}
           />
           <path
             d="M0 4q15 8 30 0t-30 0"
             fill="#e3f4f2"
-            stroke="#53415b"
+            stroke="#4c6655"
             strokeWidth={2}
           />
-          <ellipse cx="2" cy="2" rx="12" ry="3" fill="#ef6b68" />
-          <circle cx="-10" cy="2" r="3" fill="#231f3f" />
+          <ellipse cx="2" cy="2" rx="12" ry="3" fill="#d16a48" />
+          <circle cx="-10" cy="2" r="3" fill="#344d3d" />
         </g>
         <g
           {...fish.targetProps}
@@ -285,15 +285,15 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
             transform={`translate(${fish.position.x} ${fish.position.y})`}
           >
             <g className={tet.reveal}>
-              <path d="M18 0l25-20v40z" fill="#ef6b68" />
+              <path d="M18 0l25-20v40z" fill="#d16a48" />
               <ellipse
                 rx={30}
                 ry={19}
-                fill="#ffcf63"
-                stroke={fish.selected ? '#126b5e' : '#231f3f'}
+                fill="#dfb657"
+                stroke={fish.selected ? '#126b5e' : '#344d3d'}
               />
-              <path d="M-3-18l12-12 7 14m-13 32 11 10" fill="#ef6b68" />
-              <circle cx={-17} cy={-5} r={3} fill="#231f3f" stroke="none" />
+              <path d="M-3-18l12-12 7 14m-13 32 11 10" fill="#d16a48" />
+              <circle cx={-17} cy={-5} r={3} fill="#344d3d" stroke="none" />
               <path d="M-12 6q5 5 9 0" fill="none" />
             </g>
             <rect
@@ -309,7 +309,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
       </PuzzleArt>
       <TetDialogue speaker={found && !fish.placed ? 'Cá:' : 'Ngoại:'}>
         {fish.placed
-          ? 'Đủ mặt cả nhà rồi. Ngoại mời con vào mâm!'
+          ? 'Giỏi rồi! Cầm mảnh thư này ra chợ nhé. Cô bán cam sẽ nhận ra nó.'
           : fish.selected
             ? 'Chọn mình rồi, chạm giỏ để đưa mình về nhé!'
             : found
@@ -322,7 +322,7 @@ export default function Scene({ onSolved, onWrong, onProgress }: SceneProps) {
                     ? 'Ao trong veo. Có khi con phải tìm ngoài bức tranh.'
                     : lastWrong === 'empty'
                       ? 'Giỏ đang chờ khách. Con tìm cá trước nhé.'
-                      : 'Mọi thứ trên màn hình đều có thể giấu điều bất ngờ.'}
+                      : 'Bắt được cá, ngoại trao mảnh thư. Nhưng nhớ nhé, không phải cứ cá là ở dưới ao.'}
       </TetDialogue>
     </div>
   );
